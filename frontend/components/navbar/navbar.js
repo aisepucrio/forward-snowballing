@@ -40,7 +40,20 @@ function injetarNavbar() {
         </div>
       </nav>
     `;
+
+    marcarPaginaAtual(navbarContainer);
   }
+}
+
+// Destaca o item da página aberta. "/" é servido como index.html.
+function marcarPaginaAtual(navbarContainer) {
+  const paginaAtual = window.location.pathname.split('/').pop() || 'index.html';
+  navbarContainer.querySelectorAll('.navbar-nav .nav-link').forEach(link => {
+    if (link.getAttribute('href') === paginaAtual) {
+      link.classList.add('active');
+      link.setAttribute('aria-current', 'page');
+    }
+  });
 }
 
 if (document.readyState === 'loading') {
