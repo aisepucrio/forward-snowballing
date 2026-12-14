@@ -56,10 +56,12 @@ LLM_TIMEOUT_SECONDS=300
 # Modo replay (experimentos): com o caminho de uma sessão gravada pelo pacote
 # "screening simulado", a triagem serve as respostas reais da rodada escolhida
 # (analysis/replay_selection.json), com a latência gravada, e não chama a LLM.
-# Os critérios digitados precisam ser os do data/criterios.csv do pacote.
-# Vazio = triagem ao vivo.
+# Os critérios digitados precisam corresponder aos do data/criterios.csv do
+# pacote (erro de digitação e outra ordem são aceitos). Vazio = triagem ao vivo.
 LLM_REPLAY_SESSION=
 # LLM_REPLAY_SESSION=screening simulado/runs/20261213T135123Z
+# Semelhança mínima (0 a 1) entre o critério digitado e o gravado. Padrão 0.85.
+# LLM_REPLAY_CRITERIA_MIN_SIMILARITY=0.85
 
 # Fallback: quando o OpenRouter falha, a triagem tenta o Gemini direto na API
 # do Google. Chave em https://aistudio.google.com/apikey. Sem chave, nao ha fallback.

@@ -12,11 +12,15 @@ O pacote gravado nao e alterado: o Replayer dele verifica a cadeia de hashes da
 rodada e registra cada resposta servida em <sessao>/replay_served.jsonl.
 
 Regras de correspondencia:
-- Criterios: os digitados na tela precisam ser os do data/criterios.csv do
-  pacote (mesma ordem; maiusculas, espacos, ponto final e o prefixo "IC1:"
-  que a tela acrescenta sao ignorados). Se nao
-  forem, a analise inteira para com erro: as respostas gravadas valem so para
-  aqueles criterios.
+- Criterios: cada criterio digitado e ligado ao criterio gravado mais parecido
+  do mesmo tipo (data/criterios.csv do pacote), com semelhanca minima de
+  LLM_REPLAY_CRITERIA_MIN_SIMILARITY (padrao 0.85). Maiusculas, espacos, ponto
+  final e o prefixo "IC1:" da tela sao ignorados; erro de digitacao e ordem
+  diferente sao aceitos, e as respostas voltam com os IDs da tela. Quantidade
+  diferente ou criterio sem correspondente param a analise com erro: as
+  respostas gravadas valem so para aqueles criterios. A correspondencia e a
+  semelhanca vao para cada registro do log (e o texto digitado, quando nao e
+  identico).
 - Artigos: pelo titulo normalizado. Artigo sem gravacao recebe Yes/No sorteado
   em cada criterio, com uma latencia sorteada entre as da rodada, sem chamar a
   LLM. Cada caso vai para <sessao>/replay_unmatched.jsonl (encadeado por hash,
@@ -34,6 +38,7 @@ import sys
 import time
 from contextlib import contextmanager
 from datetime import datetime, timezone
+from difflib import SequenceMatcher
 from pathlib import Path
 
 from services.normalize import normalize_title
@@ -49,6 +54,9 @@ from services.prompt import (
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
 ENV_VAR = "LLM_REPLAY_SESSION"
+# Semelhanca minima (difflib, 0 a 1) entre o criterio digitado e o gravado.
+SIMILARITY_ENV_VAR = "LLM_REPLAY_CRITERIA_MIN_SIMILARITY"
+DEFAULT_MIN_SIMILARITY = 0.85
 _rng = random.SystemRandom()
 
 
@@ -104,19 +112,41 @@ def _recorded_criteria(session: Path) -> dict[str, dict[str, str]]:
     return criteria
 
 
-def _check_criteria(requested, recorded):
+def _min_similarity() -> float:
+    try:
+        return min(max(float(os.getenv(SIMILARITY_ENV_VAR, "")), 0.0), 1.0)
+    except ValueError:
+        return DEFAULT_MIN_SIMILARITY
+
+
+def _match_criteria(requested, recorded):
+    """Liga cada criterio digitado ao criterio gravado mais parecido do mesmo
+    tipo. Tolera erro de digitacao e ordem diferente; recusa criterio que nao
+    se parece com nenhum dos gravados e quantidade diferente. Devolve
+    {id digitado: id gravado} e {id digitado: semelhanca}."""
+    threshold = _min_similarity()
+    mapping, similarity = {}, {}
     for key, label in ((INCLUSION_KEY, "inclusao"), (EXCLUSION_KEY, "exclusao")):
-        got = [_normalize_criterion(t) for t in requested.get(key, {}).values()]
-        want = [_normalize_criterion(t) for t in recorded.get(key, {}).values()]
-        if got != want:
+        typed = requested.get(key, {})
+        stored = {rid: _normalize_criterion(text) for rid, text in recorded.get(key, {}).items()}
+        if len(typed) != len(stored):
             raise ReplayCriteriaMismatch(
-                f"Os criterios de {label} digitados nao sao os do experimento "
-                f"({len(got)} digitado(s), {len(want)} esperado(s)). "
-                "Use exatamente os criterios definidos para a sessao."
+                f"Foram digitados {len(typed)} criterio(s) de {label}, mas o experimento "
+                f"tem {len(stored)}. Use os criterios definidos para a sessao."
             )
-    # IDs gerados pelo app (IC1, IC2, EC1...) precisam ser os gravados.
-    if expected_criteria_ids(requested) != expected_criteria_ids(recorded):
-        raise ReplayCriteriaMismatch("Os IDs dos criterios nao correspondem aos gravados.")
+        free = dict(stored)
+        for tid, text in typed.items():
+            norm = _normalize_criterion(text)
+            ratio, rid = max((SequenceMatcher(None, norm, s).ratio(), r) for r, s in free.items())
+            if ratio < threshold:
+                raise ReplayCriteriaMismatch(
+                    f"O criterio {tid} digitado nao corresponde a nenhum criterio de {label} "
+                    f"do experimento (semelhanca maxima {ratio:.0%}, minimo {threshold:.0%}). "
+                    "Use os criterios definidos para a sessao."
+                )
+            del free[rid]
+            mapping[tid], similarity[tid] = rid, round(ratio, 4)
+    return mapping, similarity
 
 
 @contextmanager
@@ -180,7 +210,13 @@ class AppReplayer:
         self.recorded_latencies = [rec["total_ms"] for rec in self.replayer.records.values()]
 
     def check_criteria(self, criteria):
-        _check_criteria(criteria, self.recorded_criteria)
+        self.criteria_map, self.criteria_similarity = _match_criteria(criteria, self.recorded_criteria)
+        # So vai para o log quando o texto digitado nao e identico ao gravado
+        # (erro de digitacao ou outra ordem), para o relatorio do experimento.
+        exact = all(v == 1.0 for v in self.criteria_similarity.values()) and all(
+            tid == rid for tid, rid in self.criteria_map.items())
+        self.criteria_typed = None if exact else {
+            tid: text for group in criteria.values() for tid, text in group.items()}
 
     def _append_chained(self, path, entry):
         """Acrescenta o registro encadeado ao anterior. O hash anterior e relido
@@ -194,12 +230,17 @@ class AppReplayer:
                 os.fsync(f.fileno())
 
     def _log(self, rec, participant_id):
-        # Mesmos campos do Replayer._log do pacote.
-        self._append_chained(self.log_path, {
+        # Mesmos campos do Replayer._log do pacote, mais a correspondencia dos
+        # criterios digitados com os gravados.
+        entry = {
             "served_at": _now(), "participant_id": participant_id, "mode": "respond",
             "run": self.replayer.run, "criteria_set": rec["criteria_set"], "paper_id": rec["paper_id"],
             "source_record_sha256": rec["record_sha256"], "decision": rec["decision"],
-            "recorded_total_ms": rec["total_ms"]})
+            "recorded_total_ms": rec["total_ms"],
+            "criteria_map": self.criteria_map, "criteria_similarity": self.criteria_similarity}
+        if self.criteria_typed:
+            entry["criteria_typed"] = self.criteria_typed
+        self._append_chained(self.log_path, entry)
 
     def _unmatched(self, article, criteria, participant_id):
         """Artigo sem resposta gravada: Yes/No sorteado por criterio, com uma
@@ -235,8 +276,10 @@ class AppReplayer:
         started = time.perf_counter()
         self._log(rec, participant_id)
         time.sleep(max(0.0, rec["total_ms"] / 1000 - (time.perf_counter() - started)))
+        # A resposta gravada usa os IDs gravados; devolve com os IDs da tela.
+        answers = parse_criteria_response(rec["raw_response"], self.recorded_criteria)
         return {
             "title": title,
-            "results": parse_criteria_response(rec["raw_response"], criteria),
+            "results": {tid: answers[rid] for tid, rid in self.criteria_map.items()},
             "replay": {"run": self.replayer.run, "paper_id": rec["paper_id"]},
         }
