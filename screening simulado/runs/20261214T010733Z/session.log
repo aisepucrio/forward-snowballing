@@ -1,0 +1,23 @@
+[2026-12-14T01:07:37.876+00:00] calibração: prompt mínimo consumiu 589 tokens de entrada (contexto do ambiente + prompt mínimo)
+[2026-12-14T01:07:37.880+00:00] sessão 20261214T010733Z | provider=claude_code | model=claude-opus-5-5 | runs=44 | 1 conjuntos de critérios x 18 artigos
+[2026-12-14T01:07:37.880+00:00] run 01: início (18 classificações)
+[2026-12-14T01:07:39.175+00:00] run 01 #0001 snowmap/S06: IC1=Yes IC2=Yes EC1=No -> include | 1283 ms | in=1961 out=37 cache_w=0 cache_r=0
+[2026-12-14T01:07:40.405+00:00] run 01 #0002 snowmap/S05: IC1=No IC2=No EC1=No -> exclude | 1224 ms | in=1909 out=33 cache_w=0 cache_r=0
+[2026-12-14T01:07:41.742+00:00] run 01 #0003 snowmap/S04: IC1=Yes IC2=No EC1=No -> exclude | 1315 ms | in=1899 out=35 cache_w=0 cache_r=0
+[2026-12-14T01:07:43.119+00:00] run 01 #0004 snowmap/S11: IC1=Yes IC2=Yes EC1=No -> include | 1354 ms | in=1902 out=37 cache_w=0 cache_r=0
+[2026-12-14T01:07:45.307+00:00] run 01 #0005 snowmap/S07: IC1=No IC2=No EC1=No -> exclude | 2176 ms | in=1976 out=108 cache_w=0 cache_r=0
+[2026-12-14T01:07:46.566+00:00] run 01 #0006 snowmap/S14: IC1=Yes IC2=No EC1=Yes -> exclude | 1243 ms | in=1923 out=37 cache_w=0 cache_r=0
+[2026-12-14T01:07:47.981+00:00] run 01 #0007 snowmap/S03: IC1=Yes IC2=Yes EC1=No -> include | 1389 ms | in=1942 out=37 cache_w=0 cache_r=0
+[2026-12-14T01:07:49.436+00:00] run 01 #0008 snowmap/S01: IC1=Yes IC2=Yes EC1=No -> include | 1429 ms | in=1841 out=37 cache_w=0 cache_r=0
+[2026-12-14T01:07:50.921+00:00] run 01 #0009 snowmap/S02: IC1=Yes IC2=No EC1=No -> exclude | 1468 ms | in=1957 out=35 cache_w=0 cache_r=0
+[2026-12-14T01:07:52.297+00:00] run 01 #0010 snowmap/S17: IC1=Yes IC2=Yes EC1=No -> include | 1362 ms | in=1887 out=37 cache_w=0 cache_r=0
+[2026-12-14T01:07:53.516+00:00] run 01 #0011 snowmap/S13: IC1=Yes IC2=Yes EC1=No -> include | 1210 ms | in=1699 out=37 cache_w=0 cache_r=0
+[2026-12-14T01:07:54.961+00:00] run 01 #0012 snowmap/S16: IC1=No IC2=No EC1=No -> exclude | 1429 ms | in=1812 out=33 cache_w=0 cache_r=0
+[2026-12-14T01:07:56.284+00:00] run 01 #0013 snowmap/S08: IC1=Yes IC2=Yes EC1=No -> include | 1310 ms | in=1912 out=37 cache_w=0 cache_r=0
+[2026-12-14T01:07:57.488+00:00] run 01 #0014 snowmap/S09: IC1=Yes IC2=Yes EC1=No -> include | 1191 ms | in=2052 out=37 cache_w=0 cache_r=0
+[2026-12-14T01:07:58.640+00:00] run 01 #0015 snowmap/S15: IC1=Yes IC2=No EC1=Yes -> exclude | 1143 ms | in=2186 out=37 cache_w=0 cache_r=0
+[2026-12-14T01:07:59.989+00:00] run 01 #0016 snowmap/S18: IC1=Yes IC2=Yes EC1=No -> include | 1347 ms | in=1864 out=37 cache_w=0 cache_r=0
+[2026-12-14T01:08:01.351+00:00] run 01 #0017 snowmap/S12: IC1=Yes IC2=Yes EC1=No -> include | 1339 ms | in=1780 out=37 cache_w=0 cache_r=0
+[2026-12-14T01:08:02.491+00:00] run 01 #0018 snowmap/S10: IC1=No IC2=No EC1=Yes -> exclude | 1118 ms | in=1938 out=35 cache_w=0 cache_r=0
+[2026-12-14T01:08:02.508+00:00] run 01: fim em 24.611 s | ok=18 erros=0
+[2026-12-14T01:08:02.508+00:00] pausa de 30 s (cache frio na próxima rodada)

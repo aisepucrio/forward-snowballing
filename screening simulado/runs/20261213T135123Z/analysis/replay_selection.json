@@ -1,0 +1,16 @@
+{
+  "session_id": "20261213T135123Z",
+  "chosen_run": 3,
+  "rule": "maior concordância com a decisão majoritária entre as N rodadas; desempate pelo tempo total de rodada mais próximo da mediana",
+  "chosen_run_agreement_with_majority_pct": 100.0,
+  "chosen_run_wall_time_s": 22.873,
+  "median_wall_time_s": 22.873,
+  "chosen_run_calls_jsonl_sha256": "ac8751f42a576c647a9b7621aeddf565864e8fc4e28034f6afdd787d9228a9c1",
+  "ranking": [
+    3,
+    2,
+    4,
+    1,
+    5
+  ]
+}

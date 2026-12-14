@@ -1,0 +1,65 @@
+# Configuração do experimento de triagem com LLM.
+# Tudo que influencia a saída do modelo fica aqui e é registrado (com hash) no manifest de cada execução.
+
+experiment_id: triagem-llm-2026
+
+# "claude_code": usa a sua assinatura via `claude -p` (sem chave de API)
+# "anthropic":   API direta (exige ANTHROPIC_API_KEY)
+# "mock":        só para testar o pipeline; logs ficam marcados como mock
+provider: claude_code
+
+model:
+  # Use o nome completo do modelo, nunca um alias ("opus"), que pode mudar de versão entre execuções.
+  id: "claude-opus-5-5"
+  # Os campos abaixo só valem para provider: anthropic. O Claude Code não expõe temperature/max_tokens.
+  max_tokens: 1024
+  temperature: 0.0
+  # top_p: 1.0
+
+runs:
+  n: 10                        # número de execuções independentes do conjunto completo
+  shuffle_order: true          # embaralha a ordem dos artigos em cada execução (semente registrada no manifest)
+  base_seed: 20261212
+  # Espera entre rodadas. Com DISABLE_PROMPT_CACHING o cache não interfere; a pausa só espaça o uso da assinatura.
+  pause_between_runs_s: 30
+  max_retries: 3               # tentativas por chamada; toda tentativa (inclusive falha) é registrada
+
+prompt_caching:
+  enabled: true                # provider anthropic: marca system prompt + critérios com cache_control.
+                               # provider claude_code: o próprio Claude Code decide o cache; o uso real é medido nos logs.
+
+claude_code:
+  executable: claude           # ou caminho completo; para testar o parser: ["python", "tests/fake_claude.py"]
+  effort: medium               # fixado e registrado em cada chamada (low | medium | high | xhigh | max)
+  setting_sources: project     # com workdir vazio, não carrega hooks/configs do usuário
+  workdir: runs/_cc_workdir    # diretório vazio onde cada `claude -p` roda (sem CLAUDE.md, sem .mcp.json)
+  extra_args: []
+  env:                                         # aplicadas a cada `claude -p` e registradas no manifest
+    DISABLE_PROMPT_CACHING: "1"                # sem cache: toda chamada em condição idêntica (fria), em todas as rodadas
+    CLAUDE_CODE_DISABLE_CLAUDE_MDS: "1"        # não carrega CLAUDE.md do usuário/projeto
+    CLAUDE_CODE_DISABLE_BUNDLED_SKILLS: "1"    # sem skills embutidas no contexto
+    DISABLE_AUTOUPDATER: "1"                   # a versão do Claude Code não muda no meio do experimento
+    CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC: "1"
+
+calibration_probe:                             # mede o contexto que o ambiente acrescenta além do nosso prompt
+  enabled: true
+  system: "Responda apenas OK."
+  user: "OK"
+
+# O prompt é montado por src/prompt.py (módulo do sistema, sem alteração), com título e resumo apenas.
+extra_prompt: ""                               # ADDITIONAL INSTRUCTIONS FROM THE REVIEWER: vazio no experimento
+
+inputs:
+  papers_csv: data/estudos.csv             # arquivo original, sem alterações (18 estudos)
+  columns:                                 # nomes das colunas no CSV
+    id: null                               # sem coluna de ID: gera S01, S02... pela ordem das linhas
+    title: "Título"
+    abstract: "Resumo (abstract)"
+  id_prefix: S
+  criteria_csv:                            # conjuntos de critérios vindos de CSV (nome do conjunto -> arquivo)
+    snowmap:
+      path: data/criterios.csv             # arquivo original, sem alterações
+      columns: {code: "Código", type: "Tipo", text: "Critério (original, inglês)"}
+
+output:
+  runs_dir: runs

@@ -13,7 +13,10 @@ class LlmsController {
     console.log('[LLM] artigos recebidos:', Array.isArray(artigos) ? artigos.length : 0);
 
     try {
-      const resultados = await this.llmAnalysisService.analyze(req.body, { abortEmitter: req });
+      const resultados = await this.llmAnalysisService.analyze(req.body, {
+        abortEmitter: req,
+        participantId: req.sessionId,
+      });
       res.json(resultados);
     } catch (err) {
       if (err.statusCode !== 499 && err.message && err.message.includes('excedeu')) {

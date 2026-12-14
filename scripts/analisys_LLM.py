@@ -6,6 +6,7 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 
 import requests
 
+from services import llm_replay
 from services.prompt import (
     ANSWER_ERROR,
     criteria_from_text,
@@ -383,13 +384,30 @@ def _run_parallel(tasks, worker_count):
     return results
 
 
-def analisar(criterios_inclusao, criterios_exclusao, artigos, extra_prompt=""):
-    """Uma chamada a LLM por artigo, com todos os criterios."""
+def analisar(criterios_inclusao, criterios_exclusao, artigos, extra_prompt="", participant_id=None):
+    """Uma chamada a LLM por artigo, com todos os criterios. Com
+    LLM_REPLAY_SESSION no .env, serve as respostas gravadas (ver
+    services/llm_replay.py) e nao chama a LLM."""
     criteria = criteria_from_text(criterios_inclusao, criterios_exclusao)
-    tasks = [
-        (lambda artigo=artigo: classificar_artigo(artigo, criteria, extra_prompt=extra_prompt))
-        for artigo in artigos
-    ]
+
+    try:
+        replay_session = llm_replay.session_dir()
+        if replay_session is not None:
+            replayer = llm_replay.AppReplayer(replay_session)
+            replayer.check_criteria(criteria)
+    except Exception as error:
+        raise LLMFatalError(f"Modo replay: {error}") from error
+
+    if replay_session is not None:
+        tasks = [
+            (lambda artigo=artigo: replayer.classify(artigo, criteria, participant_id=participant_id))
+            for artigo in artigos
+        ]
+    else:
+        tasks = [
+            (lambda artigo=artigo: classificar_artigo(artigo, criteria, extra_prompt=extra_prompt))
+            for artigo in artigos
+        ]
     worker_count = min(
         _coerce_positive_int(os.getenv("LLM_MAX_WORKERS"), DEFAULT_LLM_WORKERS),
         max(len(tasks), 1),
@@ -415,6 +433,7 @@ if __name__ == "__main__":
             data.get("criteriosExclusao", ""),
             data.get("artigos", []),
             extra_prompt=data.get("extraPrompt", ""),
+            participant_id=data.get("participantId"),
         )
     except LLMFatalError as error:
         # {"error": ...} no stdout + exit 1 e o contrato do PythonRunner para

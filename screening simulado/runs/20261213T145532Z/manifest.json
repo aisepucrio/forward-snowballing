@@ -1,0 +1,459 @@
+{
+  "experiment_id": "triagem-llm-2026",
+  "session_id": "20261213T145532Z",
+  "is_mock": false,
+  "provider": "claude_code",
+  "sdk_version": "2.1.346 (Claude Code)",
+  "executable": "C:\\Users\\Ecoa-lab\\.local\\bin\\claude.EXE",
+  "provider_env_overrides": {
+    "DISABLE_PROMPT_CACHING": "1",
+    "CLAUDE_CODE_DISABLE_CLAUDE_MDS": "1",
+    "CLAUDE_CODE_DISABLE_BUNDLED_SKILLS": "1",
+    "DISABLE_AUTOUPDATER": "1",
+    "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1"
+  },
+  "model_config": {
+    "id": "claude-opus-5-5",
+    "max_tokens": 1024,
+    "temperature": 0.0
+  },
+  "prompt_caching": true,
+  "n_runs_planned": 30,
+  "pause_between_runs_s": 0.0,
+  "base_seed": 20261212,
+  "n_papers": 18,
+  "criteria_sets": [
+    "snowmap"
+  ],
+  "config": {
+    "experiment_id": "triagem-llm-2026",
+    "provider": "claude_code",
+    "model": {
+      "id": "claude-opus-5-5",
+      "max_tokens": 1024,
+      "temperature": 0.0
+    },
+    "runs": {
+      "n": 10,
+      "shuffle_order": true,
+      "base_seed": 20261212,
+      "pause_between_runs_s": 30,
+      "max_retries": 3
+    },
+    "prompt_caching": {
+      "enabled": true
+    },
+    "claude_code": {
+      "executable": "claude",
+      "effort": "medium",
+      "setting_sources": "project",
+      "workdir": "runs/_cc_workdir",
+      "extra_args": [],
+      "env": {
+        "DISABLE_PROMPT_CACHING": "1",
+        "CLAUDE_CODE_DISABLE_CLAUDE_MDS": "1",
+        "CLAUDE_CODE_DISABLE_BUNDLED_SKILLS": "1",
+        "DISABLE_AUTOUPDATER": "1",
+        "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1"
+      }
+    },
+    "calibration_probe": {
+      "enabled": true,
+      "system": "Responda apenas OK.",
+      "user": "OK"
+    },
+    "extra_prompt": "",
+    "inputs": {
+      "papers_csv": "data/estudos.csv",
+      "columns": {
+        "id": null,
+        "title": "Título",
+        "abstract": "Resumo (abstract)"
+      },
+      "id_prefix": "S",
+      "criteria_csv": {
+        "snowmap": {
+          "path": "data/criterios.csv",
+          "columns": {
+            "code": "Código",
+            "type": "Tipo",
+            "text": "Critério (original, inglês)"
+          }
+        }
+      }
+    },
+    "output": {
+      "runs_dir": "runs"
+    }
+  },
+  "input_sha256": {
+    "config/experiment.yaml": "b0bc62def899ef5b40bd981cf06ae68febd5e7a186b3aec9053dfcae80781628",
+    "data/estudos.csv": "dec2aab140b24c87a039562280e7b40687c2cbda76a679f27d6acd60f798af11",
+    "data/criterios.csv": "9ef31b8eef2c4abac55dde69a192371e69e15a45f6787555576564e22ab696e5",
+    "src/analyze.py": "9918203962ed1d9b43e949a5800372b6730fcf625622c3a0934f9316eca6f997",
+    "src/analyze_combined.py": "1426a297f58e4a2a06bfb29bfa82a303b21336f5ff62cf30208aff8b2e0b62fc",
+    "src/common.py": "0396dff78c690ccb846f2e1a68b40e39877cba6631a6401c865d5a75c9fe36ee",
+    "src/prompt.py": "fa230e0f1b6009a2133e982eb4acd35b20543a8fe290e55cdcafdad3af4496f9",
+    "src/providers.py": "64ca7e70106ced374d61bd999de53aa7f4ec9d7d245f63824ca9bf43d99c196d",
+    "src/replay.py": "a1d8b7b4816577e0444b1af5e52ade78f13d3fc0f15ac003b381313ccdd64f38",
+    "src/run_batch.py": "76c1de5ab4d728ac53b29f75df2207b4cd01f3d5f7121db3e6ebf97cdb4375be",
+    "src/verify.py": "89488f8f7b875200c815e83d988826a3d48aa47e017aa65b5e153ecfb5d6431f"
+  },
+  "prompt_contract": {
+    "file": "src/prompt.py",
+    "sha256": "fa230e0f1b6009a2133e982eb4acd35b20543a8fe290e55cdcafdad3af4496f9",
+    "extra_prompt": ""
+  },
+  "environment": {
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "host_sha256": "a8ecfe592886ef31"
+  },
+  "session_started_at": "2026-12-13T14:55:33.142+00:00",
+  "runs": [
+    {
+      "run": 1,
+      "seed": 20261213,
+      "started_at": "2026-12-13T14:55:34.685+00:00",
+      "n_items": 18,
+      "ended_at": "2026-12-13T14:55:58.866+00:00",
+      "wall_time_s": 24.177,
+      "n_ok": 18,
+      "n_error_attempts": 0,
+      "calls_jsonl_sha256": "4582662d91b836e0258670c95d347c67998fd60d38d97b1757f70723b1f12f40",
+      "last_record_sha256": "1abd21963b800b1024711f3fe94b99d230e363d68794c8678909187f73dde185"
+    },
+    {
+      "run": 2,
+      "seed": 20261214,
+      "started_at": "2026-12-13T14:55:58.884+00:00",
+      "n_items": 18,
+      "ended_at": "2026-12-13T14:56:21.769+00:00",
+      "wall_time_s": 22.888,
+      "n_ok": 18,
+      "n_error_attempts": 0,
+      "calls_jsonl_sha256": "ba8274139fa0ee8deffab0da2be907360ef298e66de9207898e19b33c7e277c6",
+      "last_record_sha256": "1926e83b33d2f0e1fae42823d8029b453a616e1fe8623df084c22ba79d3f14b1"
+    },
+    {
+      "run": 3,
+      "seed": 20261215,
+      "started_at": "2026-12-13T14:56:21.791+00:00",
+      "n_items": 18,
+      "ended_at": "2026-12-13T14:56:44.566+00:00",
+      "wall_time_s": 22.786,
+      "n_ok": 18,
+      "n_error_attempts": 0,
+      "calls_jsonl_sha256": "40f38d8466a9c6a487de0756239ec2aefb82e67f0afdf862bdadc1b5ce936bed",
+      "last_record_sha256": "ddcb4f69bda5291b7f33911c443fcbf8f31e9606c139f28b1f864447bddc9e72"
+    },
+    {
+      "run": 4,
+      "seed": 20261216,
+      "started_at": "2026-12-13T14:56:44.597+00:00",
+      "n_items": 18,
+      "ended_at": "2026-12-13T14:57:06.239+00:00",
+      "wall_time_s": 21.637,
+      "n_ok": 18,
+      "n_error_attempts": 0,
+      "calls_jsonl_sha256": "8783be18bcae7b4c19f67e4e47976c08d2e44d9289a7567b9346b116ce58c782",
+      "last_record_sha256": "c2e0339381d145119d350180d74f9f02f3f2bcb13dd09ca3397934785fd1842d"
+    },
+    {
+      "run": 5,
+      "seed": 20261217,
+      "started_at": "2026-12-13T14:57:06.248+00:00",
+      "n_items": 18,
+      "ended_at": "2026-12-13T14:57:31.411+00:00",
+      "wall_time_s": 25.158,
+      "n_ok": 18,
+      "n_error_attempts": 0,
+      "calls_jsonl_sha256": "1ac478bf72e2826d49090e9c1713883e04c94992043780b3367cf5b0fd6060ce",
+      "last_record_sha256": "a2651c8be962862d17bdc0fda0c5a488e85998c7a61c4950d5a1d553a37e0162"
+    },
+    {
+      "run": 6,
+      "seed": 20261218,
+      "started_at": "2026-12-13T14:57:31.426+00:00",
+      "n_items": 18,
+      "ended_at": "2026-12-13T14:57:56.052+00:00",
+      "wall_time_s": 24.615,
+      "n_ok": 18,
+      "n_error_attempts": 0,
+      "calls_jsonl_sha256": "daa0c93a55d41ff69141600e9e8cb6144011d7c909ba1514e5cf4d5b7ce276a9",
+      "last_record_sha256": "5f8fa15281f89d25850fc41c6a754995d288c92c9d7d40156723d16d7a82730f"
+    },
+    {
+      "run": 7,
+      "seed": 20261219,
+      "started_at": "2026-12-13T14:57:56.065+00:00",
+      "n_items": 18,
+      "ended_at": "2026-12-13T14:58:20.101+00:00",
+      "wall_time_s": 24.031,
+      "n_ok": 18,
+      "n_error_attempts": 0,
+      "calls_jsonl_sha256": "3b2d83b3a5ad85e1b601759218f13400d266784749a49fb8b1640b98c5b81d34",
+      "last_record_sha256": "e7ab3bcd7dafebad7e707d5f344d8c2869e6ed69d3f39bb572ef4514acfef3be"
+    },
+    {
+      "run": 8,
+      "seed": 20261220,
+      "started_at": "2026-12-13T14:58:20.123+00:00",
+      "n_items": 18,
+      "ended_at": "2026-12-13T14:58:43.507+00:00",
+      "wall_time_s": 23.389,
+      "n_ok": 18,
+      "n_error_attempts": 0,
+      "calls_jsonl_sha256": "c7b4fc56ebc9f53d9305cba0bbc23f0201ecf20b8f6583ec38645550a0120305",
+      "last_record_sha256": "c5439f71e9fa3d50a0e8bafa14e843260d9ca29d60d38daf50cbbe6d43079eff"
+    },
+    {
+      "run": 9,
+      "seed": 20261221,
+      "started_at": "2026-12-13T14:58:43.523+00:00",
+      "n_items": 18,
+      "ended_at": "2026-12-13T14:59:04.866+00:00",
+      "wall_time_s": 21.334,
+      "n_ok": 18,
+      "n_error_attempts": 0,
+      "calls_jsonl_sha256": "f2e5995905371599534225683141e34c6d4e50faf606ce2c7b58f6cc8ed654ec",
+      "last_record_sha256": "c9aa6323dd728a7602b2621a1b9925a2f0e0ec3632d39fd6e08a4f016a8d66bd"
+    },
+    {
+      "run": 10,
+      "seed": 20261222,
+      "started_at": "2026-12-13T14:59:04.892+00:00",
+      "n_items": 18,
+      "ended_at": "2026-12-13T14:59:27.761+00:00",
+      "wall_time_s": 22.868,
+      "n_ok": 18,
+      "n_error_attempts": 0,
+      "calls_jsonl_sha256": "4bb68dad268d4454f3cb01a2eb849979cd678be49c2a957ee7edcd35f771f5fb",
+      "last_record_sha256": "679297167df6b72f8fe7e314356a9bfe0d0b4dc2e8503d19cf815059eb96f489"
+    },
+    {
+      "run": 11,
+      "seed": 20261223,
+      "started_at": "2026-12-13T14:59:27.777+00:00",
+      "n_items": 18,
+      "ended_at": "2026-12-13T14:59:55.362+00:00",
+      "wall_time_s": 27.58,
+      "n_ok": 18,
+      "n_error_attempts": 0,
+      "calls_jsonl_sha256": "c7a658e0c00271718d750fa91e43e264447b916f369c1a37645ac842614a2b78",
+      "last_record_sha256": "706ff9515ce825ab90c66f22d686b42833be7dfdd3319b2eda64f46c9ebcfc12"
+    },
+    {
+      "run": 12,
+      "seed": 20261224,
+      "started_at": "2026-12-13T14:59:55.388+00:00",
+      "n_items": 18,
+      "ended_at": "2026-12-13T15:00:24.182+00:00",
+      "wall_time_s": 28.793,
+      "n_ok": 18,
+      "n_error_attempts": 0,
+      "calls_jsonl_sha256": "3b43aa518cfbb9d49d12a44f8b37e02fe1a342cd2d792efd9e6782c13e0c73a7",
+      "last_record_sha256": "030fff677e52c7988bd0a395125c65c5f94890ff1af7a48f7c38ab5e45c685f1"
+    },
+    {
+      "run": 13,
+      "seed": 20261225,
+      "started_at": "2026-12-13T15:00:24.194+00:00",
+      "n_items": 18,
+      "ended_at": "2026-12-13T15:00:53.282+00:00",
+      "wall_time_s": 29.077,
+      "n_ok": 18,
+      "n_error_attempts": 0,
+      "calls_jsonl_sha256": "5b318fb2f3b899a9ec9fa682d397797f3ee5b9db23b7905b032a5753d5d25127",
+      "last_record_sha256": "35bd0449e8bbc9919f15ee1b8ac7584ca54e96a91dbdd28368298f156c4a77ed"
+    },
+    {
+      "run": 14,
+      "seed": 20261226,
+      "started_at": "2026-12-13T15:00:53.292+00:00",
+      "n_items": 18,
+      "ended_at": "2026-12-13T15:01:21.560+00:00",
+      "wall_time_s": 28.263,
+      "n_ok": 18,
+      "n_error_attempts": 0,
+      "calls_jsonl_sha256": "a8006395e68125c92db108f8a296ab1a7ce13b94c8f7796e998ba027d785a98a",
+      "last_record_sha256": "55fc9b6780b1366b3a563834f83ead02b3fdfb2615e9c3d5c3b8a5fa3ce994f9"
+    },
+    {
+      "run": 15,
+      "seed": 20261227,
+      "started_at": "2026-12-13T15:01:21.587+00:00",
+      "n_items": 18,
+      "ended_at": "2026-12-13T15:01:49.065+00:00",
+      "wall_time_s": 27.479,
+      "n_ok": 18,
+      "n_error_attempts": 0,
+      "calls_jsonl_sha256": "0e1fa2eb9ed3d212b1b1f61470b96cdbe7f13d5f2d73b498dc6371356427b5de",
+      "last_record_sha256": "f12dbb0b79d6e36ea1ecd40d489117710bcdbff18e1b61294cd568846e9102a5"
+    },
+    {
+      "run": 16,
+      "seed": 20261228,
+      "started_at": "2026-12-13T15:01:49.081+00:00",
+      "n_items": 18,
+      "ended_at": "2026-12-13T15:02:16.888+00:00",
+      "wall_time_s": 27.807,
+      "n_ok": 18,
+      "n_error_attempts": 0,
+      "calls_jsonl_sha256": "3d61d836d248303d1354b3bd5729ee928d7641a4def62521bc31b375235809e3",
+      "last_record_sha256": "01ed80f0448f1181013ada305a03e0fd572c0d156399dbc8618af3c0199e64ac"
+    }
+  ],
+  "calibration_probe": {
+    "system": "Responda apenas OK.",
+    "user": "OK",
+    "total_input_tokens": 589,
+    "usage": {
+      "input_tokens": 589,
+      "output_tokens": 31,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "raw_usage_start": {
+        "input_tokens": 589,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_tokens": 3,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "raw_usage_end": {
+        "input_tokens": 589,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 31,
+        "output_tokens_details": {
+          "thinking_tokens": 27
+        }
+      }
+    },
+    "raw_response": "OK",
+    "total_ms": 1541.39,
+    "provider_meta": {
+      "cli_args": [
+        "-p",
+        "--model",
+        "claude-opus-5-5",
+        "--system-prompt-file",
+        "<arquivo temporário>",
+        "--disallowedTools",
+        "*",
+        "--strict-mcp-config",
+        "--disable-slash-commands",
+        "--setting-sources",
+        "project",
+        "--no-session-persistence",
+        "--max-turns",
+        "1",
+        "--output-format",
+        "stream-json",
+        "--verbose",
+        "--include-partial-messages",
+        "--effort",
+        "medium"
+      ],
+      "env_overrides": {
+        "DISABLE_PROMPT_CACHING": "1",
+        "CLAUDE_CODE_DISABLE_CLAUDE_MDS": "1",
+        "CLAUDE_CODE_DISABLE_BUNDLED_SKILLS": "1",
+        "DISABLE_AUTOUPDATER": "1",
+        "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1"
+      },
+      "exit_code": 0,
+      "stderr": "",
+      "init": {
+        "model": "claude-opus-5-5",
+        "tools": [],
+        "mcp_servers": [],
+        "plugins": [
+          {
+            "name": "cc-plugin-agents-md",
+            "path": "builtin",
+            "source": "cc-plugin-agents-md@builtin"
+          },
+          {
+            "name": "cc-plugin-privacy",
+            "path": "builtin",
+            "source": "cc-plugin-privacy@builtin"
+          },
+          {
+            "name": "cc-plugin-plugin-authoring",
+            "path": "builtin",
+            "source": "cc-plugin-plugin-authoring@builtin"
+          },
+          {
+            "name": "cc-plugin-verbs",
+            "path": "builtin",
+            "source": "cc-plugin-verbs@builtin"
+          }
+        ],
+        "claude_code_version": "2.1.346",
+        "permissionMode": "default",
+        "session_id": "ecdb3c32-88b2-43c3-8dee-d5becb83c0fc",
+        "apiKeySource": "none",
+        "slash_commands": [],
+        "output_style": "default"
+      },
+      "api_retries": [],
+      "result": {
+        "subtype": "success",
+        "is_error": false,
+        "duration_ms": 1246,
+        "duration_api_ms": 1189,
+        "num_turns": 1,
+        "total_cost_usd": 0.002976,
+        "usage": {
+          "input_tokens": 589,
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "output_tokens": 31,
+          "output_tokens_details": {
+            "thinking_tokens": 27
+          },
+          "server_tool_use": {
+            "web_search_requests": 0,
+            "web_fetch_requests": 0
+          },
+          "service_tier": "standard",
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "inference_geo": "global",
+          "iterations": [],
+          "speed": "standard",
+          "fallback_credit": null
+        },
+        "modelUsage": {
+          "claude-opus-5-5": {
+            "inputTokens": 589,
+            "outputTokens": 31,
+            "cacheReadInputTokens": 0,
+            "cacheCreationInputTokens": 0,
+            "webSearchRequests": 0,
+            "costUSD": 0.002976,
+            "contextWindow": 1000000,
+            "maxOutputTokens": 128000,
+            "thinkingTokens": 27,
+            "cacheCreationEphemeral5mInputTokens": 0,
+            "cacheCreationEphemeral1hInputTokens": 0,
+            "canonicalModel": "claude-opus-5-5",
+            "provider": "firstParty",
+            "costBasis": "list"
+          }
+        },
+        "session_id": "ecdb3c32-88b2-43c3-8dee-d5becb83c0fc",
+        "permission_denials": []
+      }
+    }
+  }
+}

@@ -13,7 +13,7 @@ class LlmAnalysisService {
     this.cache = new Map();
   }
 
-  async analyze(payload, { abortEmitter = null } = {}) {
+  async analyze(payload, { abortEmitter = null, participantId = null } = {}) {
     const artigos = Array.isArray(payload.artigos) ? payload.artigos : [];
     if (artigos.length === 0) {
       const err = new Error('Nenhum artigo enviado.');
@@ -43,17 +43,31 @@ class LlmAnalysisService {
       return this.cache.get(cacheKey);
     }
 
-    const result = await this.pythonRunner.runJsonScript('analisys_LLM.py', {
+    const rawResult = await this.pythonRunner.runJsonScript('analisys_LLM.py', {
       input: {
         ...input,
+        // Sessão (cookie) do navegador: identifica quem recebeu cada resposta
+        // no log do modo replay; fora da chave do cache.
+        participantId,
       },
       abortEmitter,
+      // Artigo sem resposta gravada no modo replay: aviso no console do
+      // servidor na hora (o restante do stderr só aparece se o script falhar).
+      onStderrLine: (line) => {
+        if (line.startsWith('[REPLAY]')) console.warn(line);
+      },
     });
+
+    // Modo replay (LLM_REPLAY_SESSION): cada análise precisa esperar a
+    // latência gravada e entrar no log de respostas servidas, então nunca vem
+    // do cache. A marca "replay" não sai do servidor.
+    const replayed = rawResult.some((article) => article && article.replay);
+    const result = rawResult.map(({ replay, ...article }) => article);
 
     const hasErrors = result.some((article) =>
       Object.values(article.results || {}).some((value) => value === 'error')
     );
-    if (!hasErrors) {
+    if (!hasErrors && !replayed) {
       if (this.cache.size >= MAX_CACHE_ENTRIES) {
         this.cache.delete(this.cache.keys().next().value);
       }

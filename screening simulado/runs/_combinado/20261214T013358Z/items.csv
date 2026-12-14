@@ -1,0 +1,19 @@
+criteria_set,paper_id,title,n_runs_ok,majority,agreement,n_include,n_exclude,n_error,maj_IC1,maj_IC2,maj_EC1,distinct_texts,latency_p50_ms
+snowmap,S01,A German Gold-Standard Dataset for Sentiment Analysis in Software Engineering,100,include,1.0,100,0,0,Yes,Yes,No,1,1328.27
+snowmap,S02,Automatic Generation of Explainability Requirements and Software Explanations From User Reviews,100,exclude,1.0,0,100,0,Yes,No,No,1,1470.81
+snowmap,S03,Different and similar perceptions of communication among software developers,100,include,1.0,100,0,0,Yes,Yes,No,1,1478.65
+snowmap,S04,Enhancing Agile Project Management for Remote Teams: A Graph Theory-Based Approach,100,exclude,1.0,0,100,0,Yes,No,No,1,1779.12
+snowmap,S05,Enhancing Sentiment Analysis with Transformers: Tackling Sarcasm Misclassification in Noisy Reviews,100,exclude,1.0,0,100,0,No,No,No,1,1321.43
+snowmap,S06,Modeling Communication Perception in Development Teams Using Monte Carlo Methods,100,include,1.0,100,0,0,Yes,Yes,No,1,1312.91
+snowmap,S07,PSYCHO-EMOTIONAL IMPACT OF DIGITAL CONTENT ON BEHAVIOR CONSUMERS,100,exclude,1.0,0,100,0,No,No,No,1,2033.48
+snowmap,S08,Towards Trustworthy Sentiment Analysis in Software Engineering: Dataset Characteristics and Tool Selection,100,include,1.0,100,0,0,Yes,Yes,No,1,1309.2
+snowmap,S09,Understanding the low inter-rater agreement on aggressiveness on the Linux Kernel Mailing List,100,include,1.0,100,0,0,Yes,Yes,No,1,1318.15
+snowmap,S10,A Systematic Mapping Study of the Empirical Explicit Aspect Extractions in Sentiment Analysis,100,exclude,1.0,0,100,0,No,No,Yes,1,1288.82
+snowmap,S11,CNN-Based Automatic Prioritization of Bug Reports,100,include,1.0,100,0,0,Yes,Yes,No,1,1329.32
+snowmap,S12,Can We Use SE-specific Sentiment Analysis Tools in a Cross-Platform Setting?Proceedings of the 17th International Conference on Mining Software Repositories (Jun,100,include,1.0,100,0,0,Yes,Yes,No,1,1299.61
+snowmap,S13,Emotion-based analysis of programming languages on Stack Overflow,100,include,1.0,100,0,0,Yes,Yes,No,1,1292.03
+snowmap,S14,How are Hybrid Development Approaches Organized? - A Systematic Literature Review,100,exclude,1.0,0,100,0,Yes,No,Yes,1,1345.16
+snowmap,S15,On Using Grey Literature and Google Scholar in Systematic Literature Reviews in Software Engineering,100,exclude,1.0,0,100,0,Yes,No,Yes,1,1342.63
+snowmap,S16,"Parallel Worlds: Repeated Initializations of the Same Team to Improve Team Viability. 4, CSCW1, Article 067 (May",100,exclude,1.0,0,100,0,No,No,No,1,1331.24
+snowmap,S17,Sentiment Analysis for Software Engineering: How Far Can Pre-trained Transformer Models Go?,100,include,1.0,100,0,0,Yes,Yes,No,1,1279.35
+snowmap,S18,Assessment of off-the-shelf SE-specific sentiment analysis tools: An extended replication study,100,include,1.0,100,0,0,Yes,Yes,No,1,1324.51

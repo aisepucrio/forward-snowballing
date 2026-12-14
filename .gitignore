@@ -13,6 +13,8 @@ app.log
 db_debug.log
 correcoes.txt
 tests_csvs/diagnostics/
+# Trava entre processos do log do modo replay (os logs .jsonl ficam versionáveis)
+replay_served.lock
 
 # Python
 __pycache__/

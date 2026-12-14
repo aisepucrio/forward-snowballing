@@ -1,0 +1,395 @@
+{
+  "session_id": "20261213T135123Z",
+  "is_mock": false,
+  "model": {
+    "id": "claude-opus-5-5",
+    "max_tokens": 1024,
+    "temperature": 0.0
+  },
+  "integrity": {
+    "run_01": {
+      "chain_ok": true,
+      "records": 18,
+      "message": "ok"
+    },
+    "run_02": {
+      "chain_ok": true,
+      "records": 18,
+      "message": "ok"
+    },
+    "run_03": {
+      "chain_ok": true,
+      "records": 18,
+      "message": "ok"
+    },
+    "run_04": {
+      "chain_ok": true,
+      "records": 18,
+      "message": "ok"
+    },
+    "run_05": {
+      "chain_ok": true,
+      "records": 18,
+      "message": "ok"
+    }
+  },
+  "agreement": {
+    "n_items_complete": 18,
+    "n_runs": 5,
+    "unanimous_items_pct": 100.0,
+    "include_exclude_flip_items_pct": 0.0,
+    "fleiss_kappa_across_runs": 1.0,
+    "decision_distribution_overall": {
+      "include": 50,
+      "exclude": 40
+    },
+    "format_strict_pct": 100.0,
+    "parse_errors": 0
+  },
+  "per_criterion": {
+    "IC1": {
+      "n_items": 18,
+      "unanimous_items_pct": 100.0,
+      "items_majority_yes": 14,
+      "calls_deviating_from_majority": 0,
+      "n_calls": 90,
+      "fleiss_kappa": 1.0
+    },
+    "IC2": {
+      "n_items": 18,
+      "unanimous_items_pct": 100.0,
+      "items_majority_yes": 10,
+      "calls_deviating_from_majority": 0,
+      "n_calls": 90,
+      "fleiss_kappa": 1.0
+    },
+    "EC1": {
+      "n_items": 18,
+      "unanimous_items_pct": 100.0,
+      "items_majority_yes": 3,
+      "calls_deviating_from_majority": 0,
+      "n_calls": 90,
+      "fleiss_kappa": 1.0
+    }
+  },
+  "overall": {
+    "latency_total_ms": {
+      "n": 90,
+      "mean": 1228.42,
+      "sd": 276.53,
+      "min": 932.84,
+      "p50": 1145.5,
+      "p95": 1805.78,
+      "max": 2257.52
+    },
+    "ttft_ms": {
+      "n": 90,
+      "mean": 1003.43,
+      "sd": 269.84,
+      "min": 684.66,
+      "p50": 918.7,
+      "p95": 1573.92,
+      "max": 2017.5
+    },
+    "api_duration_ms": {
+      "n": 90,
+      "mean": 884.82,
+      "sd": 268.42,
+      "min": 645,
+      "p50": 795.0,
+      "p95": 1503.2,
+      "max": 1984
+    },
+    "cost_usd_estimate_total": 0.7755,
+    "isolation_check": {
+      "tools_loaded": [],
+      "mcp_servers_loaded": [],
+      "plugins_loaded": [
+        "cc-plugin-agents-md",
+        "cc-plugin-plugin-authoring",
+        "cc-plugin-privacy",
+        "cc-plugin-verbs"
+      ],
+      "claude_code_versions": [
+        "2.1.346"
+      ],
+      "num_turns_distribution": {
+        "1": 90
+      }
+    },
+    "wall_time_per_run_s": {
+      "n": 5,
+      "mean": 22.4,
+      "sd": 1.49,
+      "min": 19.47,
+      "p50": 22.87,
+      "p95": 23.54,
+      "max": 23.62
+    },
+    "output_tokens_per_call": {
+      "n": 90,
+      "mean": 48.14,
+      "sd": 31.05,
+      "min": 33,
+      "p50": 37.0,
+      "p95": 128.6,
+      "max": 171
+    },
+    "input_tokens_per_call": {
+      "n": 90,
+      "mean": 1913.33,
+      "sd": 101.63,
+      "min": 1699,
+      "p50": 1910.5,
+      "p95": 2125.7,
+      "max": 2186
+    },
+    "error_attempts_total": 0,
+    "models_returned": [
+      "claude-opus-5-5"
+    ]
+  },
+  "per_run": {
+    "1": {
+      "wall_time_s": 23.62,
+      "latency_total_ms": {
+        "n": 18,
+        "mean": 1291.87,
+        "sd": 254.31,
+        "min": 1069.08,
+        "p50": 1210.7,
+        "p95": 1722.43,
+        "max": 2124.54
+      },
+      "ttft_ms": {
+        "n": 18,
+        "mean": 1082.53,
+        "sd": 245.68,
+        "min": 816.61,
+        "p50": 995.9,
+        "p95": 1459.45,
+        "max": 1858.39
+      },
+      "api_duration_ms": {
+        "n": 18,
+        "mean": 913.61,
+        "sd": 253.33,
+        "min": 673,
+        "p50": 841.0,
+        "p95": 1340.0,
+        "max": 1731
+      },
+      "cost_usd_estimate": 0.1552,
+      "tokens": {
+        "input": 34440,
+        "output": 872,
+        "cache_creation_input": 0,
+        "cache_read_input": 0
+      },
+      "error_attempts": 0,
+      "models_returned": [
+        "claude-opus-5-5"
+      ],
+      "stop_reasons": {
+        "end_turn": 18
+      },
+      "agreement_with_majority_pct": 100.0
+    },
+    "2": {
+      "wall_time_s": 22.803,
+      "latency_total_ms": {
+        "n": 18,
+        "mean": 1248.25,
+        "sd": 238.47,
+        "min": 1004.55,
+        "p50": 1150.95,
+        "p95": 1775.4,
+        "max": 1826.95
+      },
+      "ttft_ms": {
+        "n": 18,
+        "mean": 1035.91,
+        "sd": 224.81,
+        "min": 787.11,
+        "p50": 960.55,
+        "p95": 1538.54,
+        "max": 1613.71
+      },
+      "api_duration_ms": {
+        "n": 18,
+        "mean": 871.22,
+        "sd": 229.9,
+        "min": 645,
+        "p50": 784.5,
+        "p95": 1396.35,
+        "max": 1421
+      },
+      "cost_usd_estimate": 0.1548,
+      "tokens": {
+        "input": 34440,
+        "output": 850,
+        "cache_creation_input": 0,
+        "cache_read_input": 0
+      },
+      "error_attempts": 0,
+      "models_returned": [
+        "claude-opus-5-5"
+      ],
+      "stop_reasons": {
+        "end_turn": 18
+      },
+      "agreement_with_majority_pct": 100.0
+    },
+    "3": {
+      "wall_time_s": 22.873,
+      "latency_total_ms": {
+        "n": 18,
+        "mean": 1252.64,
+        "sd": 279.88,
+        "min": 998.18,
+        "p50": 1159.07,
+        "p95": 1821.22,
+        "max": 2128.67
+      },
+      "ttft_ms": {
+        "n": 18,
+        "mean": 1034.69,
+        "sd": 266.09,
+        "min": 760.66,
+        "p50": 940.23,
+        "p95": 1532.99,
+        "max": 1856.12
+      },
+      "api_duration_ms": {
+        "n": 18,
+        "mean": 897.28,
+        "sd": 281.33,
+        "min": 682,
+        "p50": 788.0,
+        "p95": 1522.2,
+        "max": 1767
+      },
+      "cost_usd_estimate": 0.1559,
+      "tokens": {
+        "input": 34440,
+        "output": 909,
+        "cache_creation_input": 0,
+        "cache_read_input": 0
+      },
+      "error_attempts": 0,
+      "models_returned": [
+        "claude-opus-5-5"
+      ],
+      "stop_reasons": {
+        "end_turn": 18
+      },
+      "agreement_with_majority_pct": 100.0
+    },
+    "4": {
+      "wall_time_s": 23.223,
+      "latency_total_ms": {
+        "n": 18,
+        "mean": 1277.28,
+        "sd": 340.91,
+        "min": 1008.23,
+        "p50": 1152.07,
+        "p95": 2123.43,
+        "max": 2257.52
+      },
+      "ttft_ms": {
+        "n": 18,
+        "mean": 1032.76,
+        "sd": 337.78,
+        "min": 768.11,
+        "p50": 909.02,
+        "p95": 1875.45,
+        "max": 2017.5
+      },
+      "api_duration_ms": {
+        "n": 18,
+        "mean": 935.11,
+        "sd": 345.55,
+        "min": 703,
+        "p50": 795.0,
+        "p95": 1739.2,
+        "max": 1984
+      },
+      "cost_usd_estimate": 0.1569,
+      "tokens": {
+        "input": 34440,
+        "output": 955,
+        "cache_creation_input": 0,
+        "cache_read_input": 0
+      },
+      "error_attempts": 0,
+      "models_returned": [
+        "claude-opus-5-5"
+      ],
+      "stop_reasons": {
+        "end_turn": 18
+      },
+      "agreement_with_majority_pct": 100.0
+    },
+    "5": {
+      "wall_time_s": 19.466,
+      "latency_total_ms": {
+        "n": 18,
+        "mean": 1072.03,
+        "sd": 185.44,
+        "min": 932.84,
+        "p50": 1023.49,
+        "p95": 1267.73,
+        "max": 1779.9
+      },
+      "ttft_ms": {
+        "n": 18,
+        "mean": 831.25,
+        "sd": 171.71,
+        "min": 684.66,
+        "p50": 795.36,
+        "p95": 1005.61,
+        "max": 1486.52
+      },
+      "api_duration_ms": {
+        "n": 18,
+        "mean": 806.89,
+        "sd": 186.82,
+        "min": 661,
+        "p50": 744.5,
+        "p95": 997.7,
+        "max": 1523
+      },
+      "cost_usd_estimate": 0.1527,
+      "tokens": {
+        "input": 34440,
+        "output": 747,
+        "cache_creation_input": 0,
+        "cache_read_input": 0
+      },
+      "error_attempts": 0,
+      "models_returned": [
+        "claude-opus-5-5"
+      ],
+      "stop_reasons": {
+        "end_turn": 18
+      },
+      "agreement_with_majority_pct": 100.0
+    }
+  },
+  "replay_selection": {
+    "session_id": "20261213T135123Z",
+    "chosen_run": 3,
+    "rule": "maior concordância com a decisão majoritária entre as N rodadas; desempate pelo tempo total de rodada mais próximo da mediana",
+    "chosen_run_agreement_with_majority_pct": 100.0,
+    "chosen_run_wall_time_s": 22.873,
+    "median_wall_time_s": 22.873,
+    "chosen_run_calls_jsonl_sha256": "ac8751f42a576c647a9b7621aeddf565864e8fc4e28034f6afdd787d9228a9c1",
+    "ranking": [
+      3,
+      2,
+      4,
+      1,
+      5
+    ]
+  }
+}

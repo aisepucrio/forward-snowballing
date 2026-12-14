@@ -1,0 +1,4 @@
+Código,Tipo,"Critério (original, inglês)"
+IC1,Inclusão,"The study is situated in the field of Software Engineering, i.e., it involves software developers or teams, software projects, or software artifacts (code, issues, requirements, mailing lists, Stack Overflow)"
+IC2,Inclusão,"The study addresses the sentiment, emotion, mood, or affect of individuals involved in software development, in terms of its objective, method, or results."
+EC1,Exclusão,"The study is secondary research, such as a systematic literature review, systematic mapping study, or literature survey."

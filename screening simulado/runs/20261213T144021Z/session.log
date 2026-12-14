@@ -1,0 +1,603 @@
+[2026-12-13T14:40:22.957+00:00] calibração: prompt mínimo consumiu 589 tokens de entrada (contexto do ambiente + prompt mínimo)
+[2026-12-13T14:40:22.968+00:00] sessão 20261213T144021Z | provider=claude_code | model=claude-opus-5-5 | runs=30 | 1 conjuntos de critérios x 18 artigos
+[2026-12-13T14:40:22.968+00:00] run 01: início (18 classificações)
+[2026-12-13T14:40:24.477+00:00] run 01 #0001 snowmap/S06: IC1=Yes IC2=Yes EC1=No -> include | 1498 ms | in=1961 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:40:25.778+00:00] run 01 #0002 snowmap/S05: IC1=No IC2=No EC1=No -> exclude | 1269 ms | in=1909 out=33 cache_w=0 cache_r=0
+[2026-12-13T14:40:27.097+00:00] run 01 #0003 snowmap/S04: IC1=Yes IC2=No EC1=No -> exclude | 1295 ms | in=1899 out=35 cache_w=0 cache_r=0
+[2026-12-13T14:40:28.390+00:00] run 01 #0004 snowmap/S11: IC1=Yes IC2=Yes EC1=No -> include | 1294 ms | in=1902 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:40:30.591+00:00] run 01 #0005 snowmap/S07: IC1=No IC2=No EC1=No -> exclude | 2184 ms | in=1976 out=128 cache_w=0 cache_r=0
+[2026-12-13T14:40:31.997+00:00] run 01 #0006 snowmap/S14: IC1=Yes IC2=No EC1=Yes -> exclude | 1372 ms | in=1923 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:40:33.217+00:00] run 01 #0007 snowmap/S03: IC1=Yes IC2=Yes EC1=No -> include | 1197 ms | in=1942 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:40:34.478+00:00] run 01 #0008 snowmap/S01: IC1=Yes IC2=Yes EC1=No -> include | 1251 ms | in=1841 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:40:35.986+00:00] run 01 #0009 snowmap/S02: IC1=Yes IC2=No EC1=No -> exclude | 1483 ms | in=1957 out=35 cache_w=0 cache_r=0
+[2026-12-13T14:40:37.344+00:00] run 01 #0010 snowmap/S17: IC1=Yes IC2=Yes EC1=No -> include | 1337 ms | in=1887 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:40:38.694+00:00] run 01 #0011 snowmap/S13: IC1=Yes IC2=Yes EC1=No -> include | 1327 ms | in=1699 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:40:39.814+00:00] run 01 #0012 snowmap/S16: IC1=No IC2=No EC1=No -> exclude | 1100 ms | in=1812 out=33 cache_w=0 cache_r=0
+[2026-12-13T14:40:41.109+00:00] run 01 #0013 snowmap/S08: IC1=Yes IC2=Yes EC1=No -> include | 1272 ms | in=1912 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:40:42.499+00:00] run 01 #0014 snowmap/S09: IC1=Yes IC2=Yes EC1=No -> include | 1375 ms | in=2052 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:40:43.805+00:00] run 01 #0015 snowmap/S15: IC1=Yes IC2=No EC1=Yes -> exclude | 1282 ms | in=2186 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:40:44.946+00:00] run 01 #0016 snowmap/S18: IC1=Yes IC2=Yes EC1=No -> include | 1119 ms | in=1864 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:40:46.332+00:00] run 01 #0017 snowmap/S12: IC1=Yes IC2=Yes EC1=No -> include | 1369 ms | in=1780 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:40:47.451+00:00] run 01 #0018 snowmap/S10: IC1=No IC2=No EC1=Yes -> exclude | 1092 ms | in=1938 out=35 cache_w=0 cache_r=0
+[2026-12-13T14:40:47.466+00:00] run 01: fim em 24.488 s | ok=18 erros=0
+[2026-12-13T14:40:47.466+00:00] run 02: início (18 classificações)
+[2026-12-13T14:40:48.592+00:00] run 02 #0001 snowmap/S17: IC1=Yes IC2=Yes EC1=No -> include | 1099 ms | in=1887 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:40:49.783+00:00] run 02 #0002 snowmap/S12: IC1=Yes IC2=Yes EC1=No -> include | 1167 ms | in=1780 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:40:51.220+00:00] run 02 #0003 snowmap/S13: IC1=Yes IC2=Yes EC1=No -> include | 1428 ms | in=1699 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:40:53.428+00:00] run 02 #0004 snowmap/S07: IC1=No IC2=No EC1=No -> exclude | 2171 ms | in=1976 out=149 cache_w=0 cache_r=0
+[2026-12-13T14:40:54.481+00:00] run 02 #0005 snowmap/S08: IC1=Yes IC2=Yes EC1=No -> include | 1037 ms | in=1912 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:40:55.683+00:00] run 02 #0006 snowmap/S09: IC1=Yes IC2=Yes EC1=No -> include | 1183 ms | in=2052 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:40:56.902+00:00] run 02 #0007 snowmap/S06: IC1=Yes IC2=Yes EC1=No -> include | 1199 ms | in=1961 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:40:58.448+00:00] run 02 #0008 snowmap/S14: IC1=Yes IC2=No EC1=Yes -> exclude | 1534 ms | in=1923 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:40:59.560+00:00] run 02 #0009 snowmap/S05: IC1=No IC2=No EC1=No -> exclude | 1089 ms | in=1909 out=33 cache_w=0 cache_r=0
+[2026-12-13T14:41:00.779+00:00] run 02 #0010 snowmap/S15: IC1=Yes IC2=No EC1=Yes -> exclude | 1206 ms | in=2186 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:41:02.393+00:00] run 02 #0011 snowmap/S16: IC1=No IC2=No EC1=No -> exclude | 1592 ms | in=1812 out=33 cache_w=0 cache_r=0
+[2026-12-13T14:41:03.480+00:00] run 02 #0012 snowmap/S18: IC1=Yes IC2=Yes EC1=No -> include | 1064 ms | in=1864 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:41:05.520+00:00] run 02 #0013 snowmap/S04: IC1=Yes IC2=No EC1=No -> exclude | 2019 ms | in=1899 out=143 cache_w=0 cache_r=0
+[2026-12-13T14:41:06.692+00:00] run 02 #0014 snowmap/S01: IC1=Yes IC2=Yes EC1=No -> include | 1160 ms | in=1841 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:41:08.080+00:00] run 02 #0015 snowmap/S02: IC1=Yes IC2=No EC1=No -> exclude | 1376 ms | in=1957 out=35 cache_w=0 cache_r=0
+[2026-12-13T14:41:09.149+00:00] run 02 #0016 snowmap/S11: IC1=Yes IC2=Yes EC1=No -> include | 1059 ms | in=1902 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:41:10.302+00:00] run 02 #0017 snowmap/S10: IC1=No IC2=No EC1=Yes -> exclude | 1126 ms | in=1938 out=35 cache_w=0 cache_r=0
+[2026-12-13T14:41:11.588+00:00] run 02 #0018 snowmap/S03: IC1=Yes IC2=Yes EC1=No -> include | 1270 ms | in=1942 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:41:11.611+00:00] run 02: fim em 24.114 s | ok=18 erros=0
+[2026-12-13T14:41:11.611+00:00] run 03: início (18 classificações)
+[2026-12-13T14:41:12.742+00:00] run 03 #0001 snowmap/S08: IC1=Yes IC2=Yes EC1=No -> include | 1110 ms | in=1912 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:41:14.035+00:00] run 03 #0002 snowmap/S02: IC1=Yes IC2=No EC1=No -> exclude | 1265 ms | in=1957 out=35 cache_w=0 cache_r=0
+[2026-12-13T14:41:15.195+00:00] run 03 #0003 snowmap/S18: IC1=Yes IC2=Yes EC1=No -> include | 1142 ms | in=1864 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:41:16.562+00:00] run 03 #0004 snowmap/S10: IC1=No IC2=No EC1=Yes -> exclude | 1341 ms | in=1938 out=35 cache_w=0 cache_r=0
+[2026-12-13T14:41:17.744+00:00] run 03 #0005 snowmap/S15: IC1=Yes IC2=No EC1=Yes -> exclude | 1177 ms | in=2186 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:41:19.051+00:00] run 03 #0006 snowmap/S01: IC1=Yes IC2=Yes EC1=No -> include | 1279 ms | in=1841 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:41:21.361+00:00] run 03 #0007 snowmap/S07: IC1=No IC2=No EC1=No -> exclude | 2302 ms | in=1976 out=137 cache_w=0 cache_r=0
+[2026-12-13T14:41:22.438+00:00] run 03 #0008 snowmap/S17: IC1=Yes IC2=Yes EC1=No -> include | 1040 ms | in=1887 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:41:24.064+00:00] run 03 #0009 snowmap/S03: IC1=Yes IC2=Yes EC1=No -> include | 1606 ms | in=1942 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:41:25.370+00:00] run 03 #0010 snowmap/S13: IC1=Yes IC2=Yes EC1=No -> include | 1290 ms | in=1699 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:41:26.702+00:00] run 03 #0011 snowmap/S06: IC1=Yes IC2=Yes EC1=No -> include | 1326 ms | in=1961 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:41:28.185+00:00] run 03 #0012 snowmap/S11: IC1=Yes IC2=Yes EC1=No -> include | 1456 ms | in=1902 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:41:29.524+00:00] run 03 #0013 snowmap/S14: IC1=Yes IC2=No EC1=Yes -> exclude | 1325 ms | in=1923 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:41:30.993+00:00] run 03 #0014 snowmap/S09: IC1=Yes IC2=Yes EC1=No -> include | 1441 ms | in=2052 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:41:32.292+00:00] run 03 #0015 snowmap/S05: IC1=No IC2=No EC1=No -> exclude | 1278 ms | in=1909 out=33 cache_w=0 cache_r=0
+[2026-12-13T14:41:33.572+00:00] run 03 #0016 snowmap/S16: IC1=No IC2=No EC1=No -> exclude | 1270 ms | in=1812 out=33 cache_w=0 cache_r=0
+[2026-12-13T14:41:35.631+00:00] run 03 #0017 snowmap/S04: IC1=Yes IC2=No EC1=No -> exclude | 2030 ms | in=1899 out=126 cache_w=0 cache_r=0
+[2026-12-13T14:41:36.892+00:00] run 03 #0018 snowmap/S12: IC1=Yes IC2=Yes EC1=No -> include | 1249 ms | in=1780 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:41:36.904+00:00] run 03: fim em 25.278 s | ok=18 erros=0
+[2026-12-13T14:41:36.908+00:00] run 04: início (18 classificações)
+[2026-12-13T14:41:38.402+00:00] run 04 #0001 snowmap/S06: IC1=Yes IC2=Yes EC1=No -> include | 1482 ms | in=1961 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:41:39.952+00:00] run 04 #0002 snowmap/S02: IC1=Yes IC2=No EC1=No -> exclude | 1526 ms | in=1957 out=35 cache_w=0 cache_r=0
+[2026-12-13T14:41:41.168+00:00] run 04 #0003 snowmap/S17: IC1=Yes IC2=Yes EC1=No -> include | 1202 ms | in=1887 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:41:42.378+00:00] run 04 #0004 snowmap/S04: IC1=Yes IC2=No EC1=No -> exclude | 1184 ms | in=1899 out=35 cache_w=0 cache_r=0
+[2026-12-13T14:41:43.731+00:00] run 04 #0005 snowmap/S16: IC1=No IC2=No EC1=No -> exclude | 1332 ms | in=1812 out=33 cache_w=0 cache_r=0
+[2026-12-13T14:41:45.140+00:00] run 04 #0006 snowmap/S10: IC1=No IC2=No EC1=Yes -> exclude | 1377 ms | in=1938 out=35 cache_w=0 cache_r=0
+[2026-12-13T14:41:46.390+00:00] run 04 #0007 snowmap/S01: IC1=Yes IC2=Yes EC1=No -> include | 1240 ms | in=1841 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:41:47.686+00:00] run 04 #0008 snowmap/S05: IC1=No IC2=No EC1=No -> exclude | 1270 ms | in=1909 out=33 cache_w=0 cache_r=0
+[2026-12-13T14:41:48.919+00:00] run 04 #0009 snowmap/S18: IC1=Yes IC2=Yes EC1=No -> include | 1220 ms | in=1864 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:41:50.173+00:00] run 04 #0010 snowmap/S12: IC1=Yes IC2=Yes EC1=No -> include | 1234 ms | in=1780 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:41:51.441+00:00] run 04 #0011 snowmap/S08: IC1=Yes IC2=Yes EC1=No -> include | 1258 ms | in=1912 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:41:52.665+00:00] run 04 #0012 snowmap/S11: IC1=Yes IC2=Yes EC1=No -> include | 1202 ms | in=1902 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:41:53.900+00:00] run 04 #0013 snowmap/S14: IC1=Yes IC2=No EC1=Yes -> exclude | 1227 ms | in=1923 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:41:55.174+00:00] run 04 #0014 snowmap/S09: IC1=Yes IC2=Yes EC1=No -> include | 1241 ms | in=2052 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:41:56.471+00:00] run 04 #0015 snowmap/S13: IC1=Yes IC2=Yes EC1=No -> include | 1286 ms | in=1699 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:41:58.425+00:00] run 04 #0016 snowmap/S07: IC1=No IC2=No EC1=No -> exclude | 1922 ms | in=1976 out=109 cache_w=0 cache_r=0
+[2026-12-13T14:41:59.681+00:00] run 04 #0017 snowmap/S15: IC1=Yes IC2=No EC1=Yes -> exclude | 1247 ms | in=2186 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:42:01.129+00:00] run 04 #0018 snowmap/S03: IC1=Yes IC2=Yes EC1=No -> include | 1420 ms | in=1942 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:42:01.146+00:00] run 04: fim em 24.225 s | ok=18 erros=0
+[2026-12-13T14:42:01.146+00:00] run 05: início (18 classificações)
+[2026-12-13T14:42:02.407+00:00] run 05 #0001 snowmap/S09: IC1=Yes IC2=Yes EC1=No -> include | 1232 ms | in=2052 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:42:03.703+00:00] run 05 #0002 snowmap/S16: IC1=No IC2=No EC1=No -> exclude | 1287 ms | in=1812 out=33 cache_w=0 cache_r=0
+[2026-12-13T14:42:05.329+00:00] run 05 #0003 snowmap/S02: IC1=Yes IC2=No EC1=No -> exclude | 1597 ms | in=1957 out=35 cache_w=0 cache_r=0
+[2026-12-13T14:42:07.489+00:00] run 05 #0004 snowmap/S04: IC1=Yes IC2=No EC1=No -> exclude | 2146 ms | in=1899 out=141 cache_w=0 cache_r=0
+[2026-12-13T14:42:08.781+00:00] run 05 #0005 snowmap/S17: IC1=Yes IC2=Yes EC1=No -> include | 1269 ms | in=1887 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:42:10.137+00:00] run 05 #0006 snowmap/S08: IC1=Yes IC2=Yes EC1=No -> include | 1336 ms | in=1912 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:42:11.452+00:00] run 05 #0007 snowmap/S12: IC1=Yes IC2=Yes EC1=No -> include | 1293 ms | in=1780 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:42:12.727+00:00] run 05 #0008 snowmap/S10: IC1=No IC2=No EC1=Yes -> exclude | 1256 ms | in=1938 out=35 cache_w=0 cache_r=0
+[2026-12-13T14:42:14.006+00:00] run 05 #0009 snowmap/S06: IC1=Yes IC2=Yes EC1=No -> include | 1246 ms | in=1961 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:42:15.233+00:00] run 05 #0010 snowmap/S14: IC1=Yes IC2=No EC1=Yes -> exclude | 1213 ms | in=1923 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:42:16.384+00:00] run 05 #0011 snowmap/S18: IC1=Yes IC2=Yes EC1=No -> include | 1136 ms | in=1864 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:42:18.308+00:00] run 05 #0012 snowmap/S07: IC1=No IC2=No EC1=No -> exclude | 1904 ms | in=1976 out=101 cache_w=0 cache_r=0
+[2026-12-13T14:42:19.872+00:00] run 05 #0013 snowmap/S05: IC1=No IC2=No EC1=No -> exclude | 1531 ms | in=1909 out=33 cache_w=0 cache_r=0
+[2026-12-13T14:42:21.013+00:00] run 05 #0014 snowmap/S01: IC1=Yes IC2=Yes EC1=No -> include | 1133 ms | in=1841 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:42:22.498+00:00] run 05 #0015 snowmap/S15: IC1=Yes IC2=No EC1=Yes -> exclude | 1461 ms | in=2186 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:42:23.755+00:00] run 05 #0016 snowmap/S13: IC1=Yes IC2=Yes EC1=No -> include | 1238 ms | in=1699 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:42:24.964+00:00] run 05 #0017 snowmap/S11: IC1=Yes IC2=Yes EC1=No -> include | 1195 ms | in=1902 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:42:26.423+00:00] run 05 #0018 snowmap/S03: IC1=Yes IC2=Yes EC1=No -> include | 1434 ms | in=1942 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:42:26.441+00:00] run 05: fim em 25.27 s | ok=18 erros=0
+[2026-12-13T14:42:26.441+00:00] run 06: início (18 classificações)
+[2026-12-13T14:42:27.588+00:00] run 06 #0001 snowmap/S10: IC1=No IC2=No EC1=Yes -> exclude | 1127 ms | in=1938 out=35 cache_w=0 cache_r=0
+[2026-12-13T14:42:28.970+00:00] run 06 #0002 snowmap/S14: IC1=Yes IC2=No EC1=Yes -> exclude | 1375 ms | in=1923 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:42:30.213+00:00] run 06 #0003 snowmap/S16: IC1=No IC2=No EC1=No -> exclude | 1226 ms | in=1812 out=33 cache_w=0 cache_r=0
+[2026-12-13T14:42:31.730+00:00] run 06 #0004 snowmap/S02: IC1=Yes IC2=No EC1=No -> exclude | 1489 ms | in=1957 out=35 cache_w=0 cache_r=0
+[2026-12-13T14:42:33.020+00:00] run 06 #0005 snowmap/S06: IC1=Yes IC2=Yes EC1=No -> include | 1268 ms | in=1961 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:42:35.108+00:00] run 06 #0006 snowmap/S07: IC1=No IC2=No EC1=No -> exclude | 2077 ms | in=1976 out=111 cache_w=0 cache_r=0
+[2026-12-13T14:42:37.208+00:00] run 06 #0007 snowmap/S04: IC1=Yes IC2=No EC1=No -> exclude | 2073 ms | in=1899 out=145 cache_w=0 cache_r=0
+[2026-12-13T14:42:38.593+00:00] run 06 #0008 snowmap/S12: IC1=Yes IC2=Yes EC1=No -> include | 1362 ms | in=1780 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:42:39.743+00:00] run 06 #0009 snowmap/S03: IC1=Yes IC2=Yes EC1=No -> include | 1140 ms | in=1942 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:42:41.046+00:00] run 06 #0010 snowmap/S11: IC1=Yes IC2=Yes EC1=No -> include | 1272 ms | in=1902 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:42:42.645+00:00] run 06 #0011 snowmap/S08: IC1=Yes IC2=Yes EC1=No -> include | 1587 ms | in=1912 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:42:43.875+00:00] run 06 #0012 snowmap/S15: IC1=Yes IC2=No EC1=Yes -> exclude | 1215 ms | in=2186 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:42:45.140+00:00] run 06 #0013 snowmap/S18: IC1=Yes IC2=Yes EC1=No -> include | 1247 ms | in=1864 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:42:46.420+00:00] run 06 #0014 snowmap/S17: IC1=Yes IC2=Yes EC1=No -> include | 1272 ms | in=1887 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:42:47.791+00:00] run 06 #0015 snowmap/S05: IC1=No IC2=No EC1=No -> exclude | 1335 ms | in=1909 out=33 cache_w=0 cache_r=0
+[2026-12-13T14:42:49.057+00:00] run 06 #0016 snowmap/S09: IC1=Yes IC2=Yes EC1=No -> include | 1253 ms | in=2052 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:42:50.285+00:00] run 06 #0017 snowmap/S01: IC1=Yes IC2=Yes EC1=No -> include | 1203 ms | in=1841 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:42:51.470+00:00] run 06 #0018 snowmap/S13: IC1=Yes IC2=Yes EC1=No -> include | 1171 ms | in=1699 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:42:51.485+00:00] run 06: fim em 25.034 s | ok=18 erros=0
+[2026-12-13T14:42:51.497+00:00] run 07: início (18 classificações)
+[2026-12-13T14:42:52.690+00:00] run 07 #0001 snowmap/S13: IC1=Yes IC2=Yes EC1=No -> include | 1182 ms | in=1699 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:42:54.141+00:00] run 07 #0002 snowmap/S05: IC1=No IC2=No EC1=No -> exclude | 1423 ms | in=1909 out=33 cache_w=0 cache_r=0
+[2026-12-13T14:42:56.581+00:00] run 07 #0003 snowmap/S07: IC1=No IC2=No EC1=No -> exclude | 2420 ms | in=1976 out=127 cache_w=0 cache_r=0
+[2026-12-13T14:42:57.848+00:00] run 07 #0004 snowmap/S01: IC1=Yes IC2=Yes EC1=No -> include | 1255 ms | in=1841 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:42:58.967+00:00] run 07 #0005 snowmap/S15: IC1=Yes IC2=No EC1=Yes -> exclude | 1104 ms | in=2186 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:43:00.228+00:00] run 07 #0006 snowmap/S18: IC1=Yes IC2=Yes EC1=No -> include | 1234 ms | in=1864 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:43:01.608+00:00] run 07 #0007 snowmap/S02: IC1=Yes IC2=No EC1=No -> exclude | 1370 ms | in=1957 out=35 cache_w=0 cache_r=0
+[2026-12-13T14:43:02.877+00:00] run 07 #0008 snowmap/S08: IC1=Yes IC2=Yes EC1=No -> include | 1243 ms | in=1912 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:43:04.163+00:00] run 07 #0009 snowmap/S06: IC1=Yes IC2=Yes EC1=No -> include | 1270 ms | in=1961 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:43:05.510+00:00] run 07 #0010 snowmap/S04: IC1=Yes IC2=No EC1=No -> exclude | 1319 ms | in=1899 out=35 cache_w=0 cache_r=0
+[2026-12-13T14:43:06.944+00:00] run 07 #0011 snowmap/S14: IC1=Yes IC2=No EC1=Yes -> exclude | 1425 ms | in=1923 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:43:08.429+00:00] run 07 #0012 snowmap/S10: IC1=No IC2=No EC1=Yes -> exclude | 1456 ms | in=1938 out=35 cache_w=0 cache_r=0
+[2026-12-13T14:43:09.599+00:00] run 07 #0013 snowmap/S16: IC1=No IC2=No EC1=No -> exclude | 1153 ms | in=1812 out=33 cache_w=0 cache_r=0
+[2026-12-13T14:43:11.263+00:00] run 07 #0014 snowmap/S03: IC1=Yes IC2=Yes EC1=No -> include | 1653 ms | in=1942 out=86 cache_w=0 cache_r=0
+[2026-12-13T14:43:12.661+00:00] run 07 #0015 snowmap/S09: IC1=Yes IC2=Yes EC1=No -> include | 1376 ms | in=2052 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:43:13.893+00:00] run 07 #0016 snowmap/S11: IC1=Yes IC2=Yes EC1=No -> include | 1205 ms | in=1902 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:43:15.169+00:00] run 07 #0017 snowmap/S17: IC1=Yes IC2=Yes EC1=No -> include | 1262 ms | in=1887 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:43:16.454+00:00] run 07 #0018 snowmap/S12: IC1=Yes IC2=Yes EC1=No -> include | 1268 ms | in=1780 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:43:16.482+00:00] run 07: fim em 24.967 s | ok=18 erros=0
+[2026-12-13T14:43:16.486+00:00] run 08: início (18 classificações)
+[2026-12-13T14:43:17.994+00:00] run 08 #0001 snowmap/S15: IC1=Yes IC2=No EC1=Yes -> exclude | 1494 ms | in=2186 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:43:19.355+00:00] run 08 #0002 snowmap/S12: IC1=Yes IC2=Yes EC1=No -> include | 1349 ms | in=1780 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:43:20.618+00:00] run 08 #0003 snowmap/S11: IC1=Yes IC2=Yes EC1=No -> include | 1242 ms | in=1902 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:43:22.076+00:00] run 08 #0004 snowmap/S02: IC1=Yes IC2=No EC1=No -> exclude | 1436 ms | in=1957 out=35 cache_w=0 cache_r=0
+[2026-12-13T14:43:23.414+00:00] run 08 #0005 snowmap/S08: IC1=Yes IC2=Yes EC1=No -> include | 1308 ms | in=1912 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:43:24.551+00:00] run 08 #0006 snowmap/S14: IC1=Yes IC2=No EC1=Yes -> exclude | 1114 ms | in=1923 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:43:25.865+00:00] run 08 #0007 snowmap/S13: IC1=Yes IC2=Yes EC1=No -> include | 1299 ms | in=1699 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:43:27.147+00:00] run 08 #0008 snowmap/S18: IC1=Yes IC2=Yes EC1=No -> include | 1263 ms | in=1864 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:43:28.566+00:00] run 08 #0009 snowmap/S01: IC1=Yes IC2=Yes EC1=No -> include | 1399 ms | in=1841 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:43:29.974+00:00] run 08 #0010 snowmap/S06: IC1=Yes IC2=Yes EC1=No -> include | 1375 ms | in=1961 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:43:31.204+00:00] run 08 #0011 snowmap/S16: IC1=No IC2=No EC1=No -> exclude | 1214 ms | in=1812 out=33 cache_w=0 cache_r=0
+[2026-12-13T14:43:32.450+00:00] run 08 #0012 snowmap/S17: IC1=Yes IC2=Yes EC1=No -> include | 1224 ms | in=1887 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:43:33.724+00:00] run 08 #0013 snowmap/S05: IC1=No IC2=No EC1=No -> exclude | 1268 ms | in=1909 out=33 cache_w=0 cache_r=0
+[2026-12-13T14:43:34.917+00:00] run 08 #0014 snowmap/S09: IC1=Yes IC2=Yes EC1=No -> include | 1160 ms | in=2052 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:43:37.231+00:00] run 08 #0015 snowmap/S07: IC1=No IC2=No EC1=No -> exclude | 2302 ms | in=1976 out=140 cache_w=0 cache_r=0
+[2026-12-13T14:43:38.567+00:00] run 08 #0016 snowmap/S10: IC1=No IC2=No EC1=Yes -> exclude | 1312 ms | in=1938 out=35 cache_w=0 cache_r=0
+[2026-12-13T14:43:39.742+00:00] run 08 #0017 snowmap/S04: IC1=Yes IC2=No EC1=No -> exclude | 1155 ms | in=1899 out=35 cache_w=0 cache_r=0
+[2026-12-13T14:43:40.982+00:00] run 08 #0018 snowmap/S03: IC1=Yes IC2=Yes EC1=No -> include | 1222 ms | in=1942 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:43:40.998+00:00] run 08: fim em 24.503 s | ok=18 erros=0
+[2026-12-13T14:43:40.998+00:00] run 09: início (18 classificações)
+[2026-12-13T14:43:42.233+00:00] run 09 #0001 snowmap/S16: IC1=No IC2=No EC1=No -> exclude | 1216 ms | in=1812 out=33 cache_w=0 cache_r=0
+[2026-12-13T14:43:43.377+00:00] run 09 #0002 snowmap/S10: IC1=No IC2=No EC1=Yes -> exclude | 1116 ms | in=1938 out=35 cache_w=0 cache_r=0
+[2026-12-13T14:43:44.495+00:00] run 09 #0003 snowmap/S11: IC1=Yes IC2=Yes EC1=No -> include | 1091 ms | in=1902 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:43:45.789+00:00] run 09 #0004 snowmap/S14: IC1=Yes IC2=No EC1=Yes -> exclude | 1275 ms | in=1923 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:43:47.074+00:00] run 09 #0005 snowmap/S08: IC1=Yes IC2=Yes EC1=No -> include | 1268 ms | in=1912 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:43:49.236+00:00] run 09 #0006 snowmap/S07: IC1=No IC2=No EC1=No -> exclude | 2142 ms | in=1976 out=108 cache_w=0 cache_r=0
+[2026-12-13T14:43:50.412+00:00] run 09 #0007 snowmap/S06: IC1=Yes IC2=Yes EC1=No -> include | 1152 ms | in=1961 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:43:51.678+00:00] run 09 #0008 snowmap/S05: IC1=No IC2=No EC1=No -> exclude | 1246 ms | in=1909 out=33 cache_w=0 cache_r=0
+[2026-12-13T14:43:52.823+00:00] run 09 #0009 snowmap/S12: IC1=Yes IC2=Yes EC1=No -> include | 1124 ms | in=1780 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:43:53.981+00:00] run 09 #0010 snowmap/S01: IC1=Yes IC2=Yes EC1=No -> include | 1149 ms | in=1841 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:43:55.258+00:00] run 09 #0011 snowmap/S17: IC1=Yes IC2=Yes EC1=No -> include | 1252 ms | in=1887 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:43:56.640+00:00] run 09 #0012 snowmap/S13: IC1=Yes IC2=Yes EC1=No -> include | 1367 ms | in=1699 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:43:58.184+00:00] run 09 #0013 snowmap/S04: IC1=Yes IC2=No EC1=No -> exclude | 1519 ms | in=1899 out=35 cache_w=0 cache_r=0
+[2026-12-13T14:43:59.524+00:00] run 09 #0014 snowmap/S18: IC1=Yes IC2=Yes EC1=No -> include | 1314 ms | in=1864 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:44:00.675+00:00] run 09 #0015 snowmap/S09: IC1=Yes IC2=Yes EC1=No -> include | 1130 ms | in=2052 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:44:01.925+00:00] run 09 #0016 snowmap/S15: IC1=Yes IC2=No EC1=Yes -> exclude | 1239 ms | in=2186 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:44:03.294+00:00] run 09 #0017 snowmap/S03: IC1=Yes IC2=Yes EC1=No -> include | 1339 ms | in=1942 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:44:04.658+00:00] run 09 #0018 snowmap/S02: IC1=Yes IC2=No EC1=No -> exclude | 1343 ms | in=1957 out=35 cache_w=0 cache_r=0
+[2026-12-13T14:44:04.675+00:00] run 09: fim em 23.646 s | ok=18 erros=0
+[2026-12-13T14:44:04.675+00:00] run 10: início (18 classificações)
+[2026-12-13T14:44:05.830+00:00] run 10 #0001 snowmap/S05: IC1=No IC2=No EC1=No -> exclude | 1143 ms | in=1909 out=33 cache_w=0 cache_r=0
+[2026-12-13T14:44:06.971+00:00] run 10 #0002 snowmap/S01: IC1=Yes IC2=Yes EC1=No -> include | 1126 ms | in=1841 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:44:08.555+00:00] run 10 #0003 snowmap/S14: IC1=Yes IC2=No EC1=Yes -> exclude | 1560 ms | in=1923 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:44:09.754+00:00] run 10 #0004 snowmap/S10: IC1=No IC2=No EC1=Yes -> exclude | 1180 ms | in=1938 out=35 cache_w=0 cache_r=0
+[2026-12-13T14:44:10.859+00:00] run 10 #0005 snowmap/S13: IC1=Yes IC2=Yes EC1=No -> include | 1079 ms | in=1699 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:44:12.216+00:00] run 10 #0006 snowmap/S06: IC1=Yes IC2=Yes EC1=No -> include | 1343 ms | in=1961 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:44:13.866+00:00] run 10 #0007 snowmap/S11: IC1=Yes IC2=Yes EC1=No -> include | 1627 ms | in=1902 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:44:15.350+00:00] run 10 #0008 snowmap/S02: IC1=Yes IC2=No EC1=No -> exclude | 1462 ms | in=1957 out=35 cache_w=0 cache_r=0
+[2026-12-13T14:44:16.875+00:00] run 10 #0009 snowmap/S17: IC1=Yes IC2=Yes EC1=No -> include | 1504 ms | in=1887 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:44:18.221+00:00] run 10 #0010 snowmap/S18: IC1=Yes IC2=Yes EC1=No -> include | 1331 ms | in=1864 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:44:19.365+00:00] run 10 #0011 snowmap/S12: IC1=Yes IC2=Yes EC1=No -> include | 1128 ms | in=1780 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:44:20.725+00:00] run 10 #0012 snowmap/S15: IC1=Yes IC2=No EC1=Yes -> exclude | 1341 ms | in=2186 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:44:21.959+00:00] run 10 #0013 snowmap/S08: IC1=Yes IC2=Yes EC1=No -> include | 1213 ms | in=1912 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:44:23.846+00:00] run 10 #0014 snowmap/S04: IC1=Yes IC2=No EC1=No -> exclude | 1875 ms | in=1899 out=144 cache_w=0 cache_r=0
+[2026-12-13T14:44:25.453+00:00] run 10 #0015 snowmap/S09: IC1=Yes IC2=Yes EC1=No -> include | 1585 ms | in=2052 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:44:27.225+00:00] run 10 #0016 snowmap/S03: IC1=Yes IC2=Yes EC1=No -> include | 1738 ms | in=1942 out=82 cache_w=0 cache_r=0
+[2026-12-13T14:44:30.206+00:00] run 10 #0017 snowmap/S07: IC1=No IC2=No EC1=No -> exclude | 2972 ms | in=1976 out=175 cache_w=0 cache_r=0
+[2026-12-13T14:44:31.780+00:00] run 10 #0018 snowmap/S16: IC1=No IC2=No EC1=No -> exclude | 1543 ms | in=1812 out=33 cache_w=0 cache_r=0
+[2026-12-13T14:44:31.796+00:00] run 10: fim em 27.103 s | ok=18 erros=0
+[2026-12-13T14:44:31.796+00:00] run 11: início (18 classificações)
+[2026-12-13T14:44:33.450+00:00] run 11 #0001 snowmap/S04: IC1=Yes IC2=No EC1=No -> exclude | 1631 ms | in=1899 out=35 cache_w=0 cache_r=0
+[2026-12-13T14:44:35.007+00:00] run 11 #0002 snowmap/S10: IC1=No IC2=No EC1=Yes -> exclude | 1532 ms | in=1938 out=35 cache_w=0 cache_r=0
+[2026-12-13T14:44:38.244+00:00] run 11 #0003 snowmap/S07: IC1=No IC2=No EC1=No -> exclude | 3215 ms | in=1976 out=197 cache_w=0 cache_r=0
+[2026-12-13T14:44:39.818+00:00] run 11 #0004 snowmap/S06: IC1=Yes IC2=Yes EC1=No -> include | 1556 ms | in=1961 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:44:41.457+00:00] run 11 #0005 snowmap/S15: IC1=Yes IC2=No EC1=Yes -> exclude | 1608 ms | in=2186 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:44:43.024+00:00] run 11 #0006 snowmap/S01: IC1=Yes IC2=Yes EC1=No -> include | 1550 ms | in=1841 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:44:44.499+00:00] run 11 #0007 snowmap/S08: IC1=Yes IC2=Yes EC1=No -> include | 1446 ms | in=1912 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:44:46.180+00:00] run 11 #0008 snowmap/S05: IC1=No IC2=No EC1=No -> exclude | 1662 ms | in=1909 out=33 cache_w=0 cache_r=0
+[2026-12-13T14:44:47.749+00:00] run 11 #0009 snowmap/S16: IC1=No IC2=No EC1=No -> exclude | 1534 ms | in=1812 out=33 cache_w=0 cache_r=0
+[2026-12-13T14:44:49.439+00:00] run 11 #0010 snowmap/S11: IC1=Yes IC2=Yes EC1=No -> include | 1671 ms | in=1902 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:44:51.065+00:00] run 11 #0011 snowmap/S14: IC1=Yes IC2=No EC1=Yes -> exclude | 1608 ms | in=1923 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:44:52.740+00:00] run 11 #0012 snowmap/S02: IC1=Yes IC2=No EC1=No -> exclude | 1652 ms | in=1957 out=35 cache_w=0 cache_r=0
+[2026-12-13T14:44:54.198+00:00] run 11 #0013 snowmap/S13: IC1=Yes IC2=Yes EC1=No -> include | 1442 ms | in=1699 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:44:55.570+00:00] run 11 #0014 snowmap/S12: IC1=Yes IC2=Yes EC1=No -> include | 1348 ms | in=1780 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:44:56.978+00:00] run 11 #0015 snowmap/S09: IC1=Yes IC2=Yes EC1=No -> include | 1390 ms | in=2052 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:44:58.573+00:00] run 11 #0016 snowmap/S03: IC1=Yes IC2=Yes EC1=No -> include | 1561 ms | in=1942 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:45:00.090+00:00] run 11 #0017 snowmap/S17: IC1=Yes IC2=Yes EC1=No -> include | 1496 ms | in=1887 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:45:01.954+00:00] run 11 #0018 snowmap/S18: IC1=Yes IC2=Yes EC1=No -> include | 1842 ms | in=1864 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:45:01.976+00:00] run 11: fim em 30.152 s | ok=18 erros=0
+[2026-12-13T14:45:01.978+00:00] run 12: início (18 classificações)
+[2026-12-13T14:45:05.086+00:00] run 12 #0001 snowmap/S15: IC1=Yes IC2=No EC1=Yes -> exclude | 3093 ms | in=2186 out=225 cache_w=0 cache_r=0
+[2026-12-13T14:45:06.761+00:00] run 12 #0002 snowmap/S07: IC1=No IC2=No EC1=No -> exclude | 1649 ms | in=1976 out=100 cache_w=0 cache_r=0
+[2026-12-13T14:45:08.405+00:00] run 12 #0003 snowmap/S18: IC1=Yes IC2=Yes EC1=No -> include | 1615 ms | in=1864 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:45:09.951+00:00] run 12 #0004 snowmap/S11: IC1=Yes IC2=Yes EC1=No -> include | 1517 ms | in=1902 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:45:11.524+00:00] run 12 #0005 snowmap/S02: IC1=Yes IC2=No EC1=No -> exclude | 1566 ms | in=1957 out=35 cache_w=0 cache_r=0
+[2026-12-13T14:45:12.944+00:00] run 12 #0006 snowmap/S08: IC1=Yes IC2=Yes EC1=No -> include | 1397 ms | in=1912 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:45:14.384+00:00] run 12 #0007 snowmap/S17: IC1=Yes IC2=Yes EC1=No -> include | 1418 ms | in=1887 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:45:15.876+00:00] run 12 #0008 snowmap/S12: IC1=Yes IC2=Yes EC1=No -> include | 1470 ms | in=1780 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:45:17.717+00:00] run 12 #0009 snowmap/S03: IC1=Yes IC2=Yes EC1=No -> include | 1822 ms | in=1942 out=87 cache_w=0 cache_r=0
+[2026-12-13T14:45:19.150+00:00] run 12 #0010 snowmap/S14: IC1=Yes IC2=No EC1=Yes -> exclude | 1417 ms | in=1923 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:45:20.896+00:00] run 12 #0011 snowmap/S06: IC1=Yes IC2=Yes EC1=No -> include | 1715 ms | in=1961 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:45:22.306+00:00] run 12 #0012 snowmap/S01: IC1=Yes IC2=Yes EC1=No -> include | 1392 ms | in=1841 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:45:23.942+00:00] run 12 #0013 snowmap/S05: IC1=No IC2=No EC1=No -> exclude | 1619 ms | in=1909 out=33 cache_w=0 cache_r=0
+[2026-12-13T14:45:25.348+00:00] run 12 #0014 snowmap/S09: IC1=Yes IC2=Yes EC1=No -> include | 1385 ms | in=2052 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:45:26.917+00:00] run 12 #0015 snowmap/S10: IC1=No IC2=No EC1=Yes -> exclude | 1529 ms | in=1938 out=35 cache_w=0 cache_r=0
+[2026-12-13T14:45:28.480+00:00] run 12 #0016 snowmap/S16: IC1=No IC2=No EC1=No -> exclude | 1541 ms | in=1812 out=33 cache_w=0 cache_r=0
+[2026-12-13T14:45:29.888+00:00] run 12 #0017 snowmap/S13: IC1=Yes IC2=Yes EC1=No -> include | 1390 ms | in=1699 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:45:31.407+00:00] run 12 #0018 snowmap/S04: IC1=Yes IC2=No EC1=No -> exclude | 1498 ms | in=1899 out=35 cache_w=0 cache_r=0
+[2026-12-13T14:45:31.439+00:00] run 12: fim em 29.438 s | ok=18 erros=0
+[2026-12-13T14:45:31.439+00:00] run 13: início (18 classificações)
+[2026-12-13T14:45:32.906+00:00] run 13 #0001 snowmap/S12: IC1=Yes IC2=Yes EC1=No -> include | 1444 ms | in=1780 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:45:35.025+00:00] run 13 #0002 snowmap/S07: IC1=No IC2=No EC1=No -> exclude | 2105 ms | in=1976 out=104 cache_w=0 cache_r=0
+[2026-12-13T14:45:36.468+00:00] run 13 #0003 snowmap/S10: IC1=No IC2=No EC1=Yes -> exclude | 1421 ms | in=1938 out=35 cache_w=0 cache_r=0
+[2026-12-13T14:45:38.076+00:00] run 13 #0004 snowmap/S08: IC1=Yes IC2=Yes EC1=No -> include | 1580 ms | in=1912 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:45:40.203+00:00] run 13 #0005 snowmap/S04: IC1=Yes IC2=No EC1=No -> exclude | 2108 ms | in=1899 out=132 cache_w=0 cache_r=0
+[2026-12-13T14:45:41.610+00:00] run 13 #0006 snowmap/S01: IC1=Yes IC2=Yes EC1=No -> include | 1377 ms | in=1841 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:45:43.147+00:00] run 13 #0007 snowmap/S16: IC1=No IC2=No EC1=No -> exclude | 1512 ms | in=1812 out=33 cache_w=0 cache_r=0
+[2026-12-13T14:45:44.482+00:00] run 13 #0008 snowmap/S15: IC1=Yes IC2=No EC1=Yes -> exclude | 1325 ms | in=2186 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:45:46.004+00:00] run 13 #0009 snowmap/S06: IC1=Yes IC2=Yes EC1=No -> include | 1518 ms | in=1961 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:45:47.668+00:00] run 13 #0010 snowmap/S02: IC1=Yes IC2=No EC1=No -> exclude | 1633 ms | in=1957 out=35 cache_w=0 cache_r=0
+[2026-12-13T14:45:49.226+00:00] run 13 #0011 snowmap/S11: IC1=Yes IC2=Yes EC1=No -> include | 1538 ms | in=1902 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:45:50.857+00:00] run 13 #0012 snowmap/S14: IC1=Yes IC2=No EC1=Yes -> exclude | 1607 ms | in=1923 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:45:52.423+00:00] run 13 #0013 snowmap/S05: IC1=No IC2=No EC1=No -> exclude | 1548 ms | in=1909 out=33 cache_w=0 cache_r=0
+[2026-12-13T14:45:53.904+00:00] run 13 #0014 snowmap/S17: IC1=Yes IC2=Yes EC1=No -> include | 1468 ms | in=1887 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:45:55.343+00:00] run 13 #0015 snowmap/S18: IC1=Yes IC2=Yes EC1=No -> include | 1410 ms | in=1864 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:45:56.787+00:00] run 13 #0016 snowmap/S09: IC1=Yes IC2=Yes EC1=No -> include | 1420 ms | in=2052 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:45:58.687+00:00] run 13 #0017 snowmap/S03: IC1=Yes IC2=Yes EC1=No -> include | 1879 ms | in=1942 out=84 cache_w=0 cache_r=0
+[2026-12-13T14:46:00.098+00:00] run 13 #0018 snowmap/S13: IC1=Yes IC2=Yes EC1=No -> include | 1390 ms | in=1699 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:46:00.119+00:00] run 13: fim em 28.659 s | ok=18 erros=0
+[2026-12-13T14:46:00.119+00:00] run 14: início (18 classificações)
+[2026-12-13T14:46:01.526+00:00] run 14 #0001 snowmap/S18: IC1=Yes IC2=Yes EC1=No -> include | 1380 ms | in=1864 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:46:03.398+00:00] run 14 #0002 snowmap/S03: IC1=Yes IC2=Yes EC1=No -> include | 1860 ms | in=1942 out=89 cache_w=0 cache_r=0
+[2026-12-13T14:46:04.810+00:00] run 14 #0003 snowmap/S08: IC1=Yes IC2=Yes EC1=No -> include | 1383 ms | in=1912 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:46:06.282+00:00] run 14 #0004 snowmap/S12: IC1=Yes IC2=Yes EC1=No -> include | 1451 ms | in=1780 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:46:07.769+00:00] run 14 #0005 snowmap/S01: IC1=Yes IC2=Yes EC1=No -> include | 1474 ms | in=1841 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:46:09.441+00:00] run 14 #0006 snowmap/S15: IC1=Yes IC2=No EC1=Yes -> exclude | 1644 ms | in=2186 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:46:10.923+00:00] run 14 #0007 snowmap/S16: IC1=No IC2=No EC1=No -> exclude | 1467 ms | in=1812 out=33 cache_w=0 cache_r=0
+[2026-12-13T14:46:12.333+00:00] run 14 #0008 snowmap/S10: IC1=No IC2=No EC1=Yes -> exclude | 1375 ms | in=1938 out=35 cache_w=0 cache_r=0
+[2026-12-13T14:46:14.006+00:00] run 14 #0009 snowmap/S17: IC1=Yes IC2=Yes EC1=No -> include | 1655 ms | in=1887 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:46:15.555+00:00] run 14 #0010 snowmap/S02: IC1=Yes IC2=No EC1=No -> exclude | 1528 ms | in=1957 out=35 cache_w=0 cache_r=0
+[2026-12-13T14:46:17.573+00:00] run 14 #0011 snowmap/S07: IC1=No IC2=No EC1=No -> exclude | 1990 ms | in=1976 out=95 cache_w=0 cache_r=0
+[2026-12-13T14:46:19.128+00:00] run 14 #0012 snowmap/S11: IC1=Yes IC2=Yes EC1=No -> include | 1530 ms | in=1902 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:46:20.565+00:00] run 14 #0013 snowmap/S09: IC1=Yes IC2=Yes EC1=No -> include | 1430 ms | in=2052 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:46:22.292+00:00] run 14 #0014 snowmap/S13: IC1=Yes IC2=Yes EC1=No -> include | 1702 ms | in=1699 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:46:23.768+00:00] run 14 #0015 snowmap/S05: IC1=No IC2=No EC1=No -> exclude | 1448 ms | in=1909 out=33 cache_w=0 cache_r=0
+[2026-12-13T14:46:25.337+00:00] run 14 #0016 snowmap/S14: IC1=Yes IC2=No EC1=Yes -> exclude | 1552 ms | in=1923 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:46:27.006+00:00] run 14 #0017 snowmap/S04: IC1=Yes IC2=No EC1=No -> exclude | 1646 ms | in=1899 out=35 cache_w=0 cache_r=0
+[2026-12-13T14:46:28.488+00:00] run 14 #0018 snowmap/S06: IC1=Yes IC2=Yes EC1=No -> include | 1453 ms | in=1961 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:46:28.504+00:00] run 14: fim em 28.366 s | ok=18 erros=0
+[2026-12-13T14:46:28.504+00:00] run 15: início (18 classificações)
+[2026-12-13T14:46:30.153+00:00] run 15 #0001 snowmap/S01: IC1=Yes IC2=Yes EC1=No -> include | 1633 ms | in=1841 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:46:31.737+00:00] run 15 #0002 snowmap/S10: IC1=No IC2=No EC1=Yes -> exclude | 1556 ms | in=1938 out=35 cache_w=0 cache_r=0
+[2026-12-13T14:46:33.310+00:00] run 15 #0003 snowmap/S11: IC1=Yes IC2=Yes EC1=No -> include | 1545 ms | in=1902 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:46:34.989+00:00] run 15 #0004 snowmap/S09: IC1=Yes IC2=Yes EC1=No -> include | 1666 ms | in=2052 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:46:36.469+00:00] run 15 #0005 snowmap/S08: IC1=Yes IC2=Yes EC1=No -> include | 1465 ms | in=1912 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:46:38.148+00:00] run 15 #0006 snowmap/S17: IC1=Yes IC2=Yes EC1=No -> include | 1645 ms | in=1887 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:46:39.790+00:00] run 15 #0007 snowmap/S06: IC1=Yes IC2=Yes EC1=No -> include | 1625 ms | in=1961 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:46:41.298+00:00] run 15 #0008 snowmap/S13: IC1=Yes IC2=Yes EC1=No -> include | 1486 ms | in=1699 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:46:43.064+00:00] run 15 #0009 snowmap/S15: IC1=Yes IC2=No EC1=Yes -> exclude | 1754 ms | in=2186 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:46:44.570+00:00] run 15 #0010 snowmap/S16: IC1=No IC2=No EC1=No -> exclude | 1485 ms | in=1812 out=33 cache_w=0 cache_r=0
+[2026-12-13T14:46:47.308+00:00] run 15 #0011 snowmap/S07: IC1=No IC2=No EC1=No -> exclude | 2724 ms | in=1976 out=193 cache_w=0 cache_r=0
+[2026-12-13T14:46:48.834+00:00] run 15 #0012 snowmap/S05: IC1=No IC2=No EC1=No -> exclude | 1488 ms | in=1909 out=33 cache_w=0 cache_r=0
+[2026-12-13T14:46:50.247+00:00] run 15 #0013 snowmap/S18: IC1=Yes IC2=Yes EC1=No -> include | 1400 ms | in=1864 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:46:51.954+00:00] run 15 #0014 snowmap/S14: IC1=Yes IC2=No EC1=Yes -> exclude | 1682 ms | in=1923 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:46:53.453+00:00] run 15 #0015 snowmap/S02: IC1=Yes IC2=No EC1=No -> exclude | 1491 ms | in=1957 out=35 cache_w=0 cache_r=0
+[2026-12-13T14:46:54.968+00:00] run 15 #0016 snowmap/S12: IC1=Yes IC2=Yes EC1=No -> include | 1479 ms | in=1780 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:46:56.882+00:00] run 15 #0017 snowmap/S03: IC1=Yes IC2=Yes EC1=No -> include | 1894 ms | in=1942 out=86 cache_w=0 cache_r=0
+[2026-12-13T14:46:58.584+00:00] run 15 #0018 snowmap/S04: IC1=Yes IC2=No EC1=No -> exclude | 1683 ms | in=1899 out=35 cache_w=0 cache_r=0
+[2026-12-13T14:46:58.613+00:00] run 15: fim em 30.077 s | ok=18 erros=0
+[2026-12-13T14:46:58.615+00:00] run 16: início (18 classificações)
+[2026-12-13T14:47:00.162+00:00] run 16 #0001 snowmap/S05: IC1=No IC2=No EC1=No -> exclude | 1525 ms | in=1909 out=33 cache_w=0 cache_r=0
+[2026-12-13T14:47:01.614+00:00] run 16 #0002 snowmap/S17: IC1=Yes IC2=Yes EC1=No -> include | 1437 ms | in=1887 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:47:03.126+00:00] run 16 #0003 snowmap/S01: IC1=Yes IC2=Yes EC1=No -> include | 1491 ms | in=1841 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:47:04.595+00:00] run 16 #0004 snowmap/S12: IC1=Yes IC2=Yes EC1=No -> include | 1443 ms | in=1780 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:47:06.230+00:00] run 16 #0005 snowmap/S02: IC1=Yes IC2=No EC1=No -> exclude | 1614 ms | in=1957 out=35 cache_w=0 cache_r=0
+[2026-12-13T14:47:07.640+00:00] run 16 #0006 snowmap/S15: IC1=Yes IC2=No EC1=Yes -> exclude | 1388 ms | in=2186 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:47:09.248+00:00] run 16 #0007 snowmap/S06: IC1=Yes IC2=Yes EC1=No -> include | 1590 ms | in=1961 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:47:10.739+00:00] run 16 #0008 snowmap/S04: IC1=Yes IC2=No EC1=No -> exclude | 1468 ms | in=1899 out=35 cache_w=0 cache_r=0
+[2026-12-13T14:47:12.337+00:00] run 16 #0009 snowmap/S10: IC1=No IC2=No EC1=Yes -> exclude | 1571 ms | in=1938 out=35 cache_w=0 cache_r=0
+[2026-12-13T14:47:13.685+00:00] run 16 #0010 snowmap/S16: IC1=No IC2=No EC1=No -> exclude | 1333 ms | in=1812 out=33 cache_w=0 cache_r=0
+[2026-12-13T14:47:15.588+00:00] run 16 #0011 snowmap/S07: IC1=No IC2=No EC1=No -> exclude | 1873 ms | in=1976 out=99 cache_w=0 cache_r=0
+[2026-12-13T14:47:17.148+00:00] run 16 #0012 snowmap/S18: IC1=Yes IC2=Yes EC1=No -> include | 1540 ms | in=1864 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:47:18.537+00:00] run 16 #0013 snowmap/S09: IC1=Yes IC2=Yes EC1=No -> include | 1366 ms | in=2052 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:47:20.101+00:00] run 16 #0014 snowmap/S08: IC1=Yes IC2=Yes EC1=No -> include | 1542 ms | in=1912 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:47:21.465+00:00] run 16 #0015 snowmap/S11: IC1=Yes IC2=Yes EC1=No -> include | 1343 ms | in=1902 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:47:22.907+00:00] run 16 #0016 snowmap/S03: IC1=Yes IC2=Yes EC1=No -> include | 1420 ms | in=1942 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:47:24.354+00:00] run 16 #0017 snowmap/S13: IC1=Yes IC2=Yes EC1=No -> include | 1427 ms | in=1699 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:47:25.754+00:00] run 16 #0018 snowmap/S14: IC1=Yes IC2=No EC1=Yes -> exclude | 1373 ms | in=1923 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:47:25.775+00:00] run 16: fim em 27.14 s | ok=18 erros=0
+[2026-12-13T14:47:25.775+00:00] run 17: início (18 classificações)
+[2026-12-13T14:47:27.566+00:00] run 17 #0001 snowmap/S07: IC1=No IC2=No EC1=No -> exclude | 1768 ms | in=1976 out=102 cache_w=0 cache_r=0
+[2026-12-13T14:47:28.965+00:00] run 17 #0002 snowmap/S16: IC1=No IC2=No EC1=No -> exclude | 1365 ms | in=1812 out=33 cache_w=0 cache_r=0
+[2026-12-13T14:47:30.934+00:00] run 17 #0003 snowmap/S03: IC1=Yes IC2=Yes EC1=No -> include | 1950 ms | in=1942 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:47:32.326+00:00] run 17 #0004 snowmap/S14: IC1=Yes IC2=No EC1=Yes -> exclude | 1374 ms | in=1923 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:47:33.721+00:00] run 17 #0005 snowmap/S09: IC1=Yes IC2=Yes EC1=No -> include | 1366 ms | in=2052 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:47:35.100+00:00] run 17 #0006 snowmap/S13: IC1=Yes IC2=Yes EC1=No -> include | 1353 ms | in=1699 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:47:36.489+00:00] run 17 #0007 snowmap/S05: IC1=No IC2=No EC1=No -> exclude | 1385 ms | in=1909 out=33 cache_w=0 cache_r=0
+[2026-12-13T14:47:37.708+00:00] run 17 #0008 snowmap/S01: IC1=Yes IC2=Yes EC1=No -> include | 1192 ms | in=1841 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:47:39.326+00:00] run 17 #0009 snowmap/S02: IC1=Yes IC2=No EC1=No -> exclude | 1596 ms | in=1957 out=35 cache_w=0 cache_r=0
+[2026-12-13T14:47:41.197+00:00] run 17 #0010 snowmap/S10: IC1=No IC2=No EC1=Yes -> exclude | 1853 ms | in=1938 out=35 cache_w=0 cache_r=0
+[2026-12-13T14:47:42.795+00:00] run 17 #0011 snowmap/S17: IC1=Yes IC2=Yes EC1=No -> include | 1574 ms | in=1887 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:47:44.502+00:00] run 17 #0012 snowmap/S15: IC1=Yes IC2=No EC1=Yes -> exclude | 1674 ms | in=2186 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:47:45.957+00:00] run 17 #0013 snowmap/S04: IC1=Yes IC2=No EC1=No -> exclude | 1433 ms | in=1899 out=35 cache_w=0 cache_r=0
+[2026-12-13T14:47:47.317+00:00] run 17 #0014 snowmap/S18: IC1=Yes IC2=Yes EC1=No -> include | 1344 ms | in=1864 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:47:48.708+00:00] run 17 #0015 snowmap/S11: IC1=Yes IC2=Yes EC1=No -> include | 1363 ms | in=1902 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:47:50.129+00:00] run 17 #0016 snowmap/S06: IC1=Yes IC2=Yes EC1=No -> include | 1402 ms | in=1961 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:47:51.609+00:00] run 17 #0017 snowmap/S12: IC1=Yes IC2=Yes EC1=No -> include | 1460 ms | in=1780 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:47:53.149+00:00] run 17 #0018 snowmap/S08: IC1=Yes IC2=Yes EC1=No -> include | 1519 ms | in=1912 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:47:53.179+00:00] run 17: fim em 27.379 s | ok=18 erros=0
+[2026-12-13T14:47:53.179+00:00] run 18: início (18 classificações)
+[2026-12-13T14:47:54.701+00:00] run 18 #0001 snowmap/S01: IC1=Yes IC2=Yes EC1=No -> include | 1490 ms | in=1841 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:47:56.238+00:00] run 18 #0002 snowmap/S16: IC1=No IC2=No EC1=No -> exclude | 1523 ms | in=1812 out=33 cache_w=0 cache_r=0
+[2026-12-13T14:47:57.599+00:00] run 18 #0003 snowmap/S18: IC1=Yes IC2=Yes EC1=No -> include | 1334 ms | in=1864 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:47:59.181+00:00] run 18 #0004 snowmap/S10: IC1=No IC2=No EC1=Yes -> exclude | 1569 ms | in=1938 out=35 cache_w=0 cache_r=0
+[2026-12-13T14:48:00.594+00:00] run 18 #0005 snowmap/S05: IC1=No IC2=No EC1=No -> exclude | 1392 ms | in=1909 out=33 cache_w=0 cache_r=0
+[2026-12-13T14:48:02.174+00:00] run 18 #0006 snowmap/S03: IC1=Yes IC2=Yes EC1=No -> include | 1546 ms | in=1942 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:48:03.628+00:00] run 18 #0007 snowmap/S14: IC1=Yes IC2=No EC1=Yes -> exclude | 1444 ms | in=1923 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:48:05.335+00:00] run 18 #0008 snowmap/S02: IC1=Yes IC2=No EC1=No -> exclude | 1682 ms | in=1957 out=35 cache_w=0 cache_r=0
+[2026-12-13T14:48:06.873+00:00] run 18 #0009 snowmap/S11: IC1=Yes IC2=Yes EC1=No -> include | 1516 ms | in=1902 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:48:09.118+00:00] run 18 #0010 snowmap/S04: IC1=Yes IC2=No EC1=No -> exclude | 2220 ms | in=1899 out=120 cache_w=0 cache_r=0
+[2026-12-13T14:48:10.543+00:00] run 18 #0011 snowmap/S09: IC1=Yes IC2=Yes EC1=No -> include | 1393 ms | in=2052 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:48:11.930+00:00] run 18 #0012 snowmap/S17: IC1=Yes IC2=Yes EC1=No -> include | 1372 ms | in=1887 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:48:13.307+00:00] run 18 #0013 snowmap/S12: IC1=Yes IC2=Yes EC1=No -> include | 1348 ms | in=1780 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:48:14.774+00:00] run 18 #0014 snowmap/S13: IC1=Yes IC2=Yes EC1=No -> include | 1453 ms | in=1699 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:48:16.251+00:00] run 18 #0015 snowmap/S15: IC1=Yes IC2=No EC1=Yes -> exclude | 1451 ms | in=2186 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:48:17.932+00:00] run 18 #0016 snowmap/S06: IC1=Yes IC2=Yes EC1=No -> include | 1664 ms | in=1961 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:48:19.270+00:00] run 18 #0017 snowmap/S08: IC1=Yes IC2=Yes EC1=No -> include | 1314 ms | in=1912 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:48:21.402+00:00] run 18 #0018 snowmap/S07: IC1=No IC2=No EC1=No -> exclude | 2109 ms | in=1976 out=96 cache_w=0 cache_r=0
+[2026-12-13T14:48:21.421+00:00] run 18: fim em 28.22 s | ok=18 erros=0
+[2026-12-13T14:48:21.421+00:00] run 19: início (18 classificações)
+[2026-12-13T14:48:23.143+00:00] run 19 #0001 snowmap/S02: IC1=Yes IC2=No EC1=No -> exclude | 1694 ms | in=1957 out=35 cache_w=0 cache_r=0
+[2026-12-13T14:48:24.669+00:00] run 19 #0002 snowmap/S06: IC1=Yes IC2=Yes EC1=No -> include | 1513 ms | in=1961 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:48:26.833+00:00] run 19 #0003 snowmap/S17: IC1=Yes IC2=Yes EC1=No -> include | 2156 ms | in=1887 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:48:28.301+00:00] run 19 #0004 snowmap/S11: IC1=Yes IC2=Yes EC1=No -> include | 1432 ms | in=1902 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:48:29.759+00:00] run 19 #0005 snowmap/S15: IC1=Yes IC2=No EC1=Yes -> exclude | 1441 ms | in=2186 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:48:31.747+00:00] run 19 #0006 snowmap/S07: IC1=No IC2=No EC1=No -> exclude | 1973 ms | in=1976 out=99 cache_w=0 cache_r=0
+[2026-12-13T14:48:33.112+00:00] run 19 #0007 snowmap/S13: IC1=Yes IC2=Yes EC1=No -> include | 1357 ms | in=1699 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:48:34.596+00:00] run 19 #0008 snowmap/S03: IC1=Yes IC2=Yes EC1=No -> include | 1448 ms | in=1942 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:48:36.974+00:00] run 19 #0009 snowmap/S04: IC1=Yes IC2=No EC1=No -> exclude | 2359 ms | in=1899 out=144 cache_w=0 cache_r=0
+[2026-12-13T14:48:38.413+00:00] run 19 #0010 snowmap/S14: IC1=Yes IC2=No EC1=Yes -> exclude | 1430 ms | in=1923 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:48:39.877+00:00] run 19 #0011 snowmap/S10: IC1=No IC2=No EC1=Yes -> exclude | 1442 ms | in=1938 out=35 cache_w=0 cache_r=0
+[2026-12-13T14:48:41.346+00:00] run 19 #0012 snowmap/S16: IC1=No IC2=No EC1=No -> exclude | 1456 ms | in=1812 out=33 cache_w=0 cache_r=0
+[2026-12-13T14:48:43.028+00:00] run 19 #0013 snowmap/S12: IC1=Yes IC2=Yes EC1=No -> include | 1660 ms | in=1780 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:48:44.446+00:00] run 19 #0014 snowmap/S05: IC1=No IC2=No EC1=No -> exclude | 1394 ms | in=1909 out=33 cache_w=0 cache_r=0
+[2026-12-13T14:48:45.991+00:00] run 19 #0015 snowmap/S08: IC1=Yes IC2=Yes EC1=No -> include | 1512 ms | in=1912 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:48:47.482+00:00] run 19 #0016 snowmap/S01: IC1=Yes IC2=Yes EC1=No -> include | 1468 ms | in=1841 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:48:48.927+00:00] run 19 #0017 snowmap/S18: IC1=Yes IC2=Yes EC1=No -> include | 1420 ms | in=1864 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:48:50.474+00:00] run 19 #0018 snowmap/S09: IC1=Yes IC2=Yes EC1=No -> include | 1522 ms | in=2052 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:48:50.495+00:00] run 19: fim em 29.048 s | ok=18 erros=0
+[2026-12-13T14:48:50.497+00:00] run 20: início (18 classificações)
+[2026-12-13T14:48:51.999+00:00] run 20 #0001 snowmap/S01: IC1=Yes IC2=Yes EC1=No -> include | 1479 ms | in=1841 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:48:53.429+00:00] run 20 #0002 snowmap/S05: IC1=No IC2=No EC1=No -> exclude | 1417 ms | in=1909 out=33 cache_w=0 cache_r=0
+[2026-12-13T14:48:54.983+00:00] run 20 #0003 snowmap/S09: IC1=Yes IC2=Yes EC1=No -> include | 1526 ms | in=2052 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:48:56.385+00:00] run 20 #0004 snowmap/S03: IC1=Yes IC2=Yes EC1=No -> include | 1387 ms | in=1942 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:48:57.803+00:00] run 20 #0005 snowmap/S12: IC1=Yes IC2=Yes EC1=No -> include | 1398 ms | in=1780 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:48:59.280+00:00] run 20 #0006 snowmap/S06: IC1=Yes IC2=Yes EC1=No -> include | 1451 ms | in=1961 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:49:01.347+00:00] run 20 #0007 snowmap/S04: IC1=Yes IC2=No EC1=No -> exclude | 2057 ms | in=1899 out=138 cache_w=0 cache_r=0
+[2026-12-13T14:49:02.992+00:00] run 20 #0008 snowmap/S02: IC1=Yes IC2=No EC1=No -> exclude | 1621 ms | in=1957 out=35 cache_w=0 cache_r=0
+[2026-12-13T14:49:04.547+00:00] run 20 #0009 snowmap/S14: IC1=Yes IC2=No EC1=Yes -> exclude | 1540 ms | in=1923 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:49:05.959+00:00] run 20 #0010 snowmap/S08: IC1=Yes IC2=Yes EC1=No -> include | 1382 ms | in=1912 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:49:07.858+00:00] run 20 #0011 snowmap/S07: IC1=No IC2=No EC1=No -> exclude | 1869 ms | in=1976 out=102 cache_w=0 cache_r=0
+[2026-12-13T14:49:09.419+00:00] run 20 #0012 snowmap/S11: IC1=Yes IC2=Yes EC1=No -> include | 1545 ms | in=1902 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:49:11.202+00:00] run 20 #0013 snowmap/S18: IC1=Yes IC2=Yes EC1=No -> include | 1750 ms | in=1864 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:49:12.874+00:00] run 20 #0014 snowmap/S10: IC1=No IC2=No EC1=Yes -> exclude | 1661 ms | in=1938 out=35 cache_w=0 cache_r=0
+[2026-12-13T14:49:14.460+00:00] run 20 #0015 snowmap/S15: IC1=Yes IC2=No EC1=Yes -> exclude | 1557 ms | in=2186 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:49:15.920+00:00] run 20 #0016 snowmap/S13: IC1=Yes IC2=Yes EC1=No -> include | 1442 ms | in=1699 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:49:17.462+00:00] run 20 #0017 snowmap/S16: IC1=No IC2=No EC1=No -> exclude | 1513 ms | in=1812 out=33 cache_w=0 cache_r=0
+[2026-12-13T14:49:18.913+00:00] run 20 #0018 snowmap/S17: IC1=Yes IC2=Yes EC1=No -> include | 1437 ms | in=1887 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:49:18.945+00:00] run 20: fim em 28.428 s | ok=18 erros=0
+[2026-12-13T14:49:18.945+00:00] run 21: início (18 classificações)
+[2026-12-13T14:49:20.402+00:00] run 21 #0001 snowmap/S06: IC1=Yes IC2=Yes EC1=No -> include | 1439 ms | in=1961 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:49:22.363+00:00] run 21 #0002 snowmap/S07: IC1=No IC2=No EC1=No -> exclude | 1947 ms | in=1976 out=103 cache_w=0 cache_r=0
+[2026-12-13T14:49:23.789+00:00] run 21 #0003 snowmap/S08: IC1=Yes IC2=Yes EC1=No -> include | 1404 ms | in=1912 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:49:25.302+00:00] run 21 #0004 snowmap/S03: IC1=Yes IC2=Yes EC1=No -> include | 1487 ms | in=1942 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:49:26.707+00:00] run 21 #0005 snowmap/S14: IC1=Yes IC2=No EC1=Yes -> exclude | 1393 ms | in=1923 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:49:28.189+00:00] run 21 #0006 snowmap/S17: IC1=Yes IC2=Yes EC1=No -> include | 1448 ms | in=1887 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:49:29.783+00:00] run 21 #0007 snowmap/S12: IC1=Yes IC2=Yes EC1=No -> include | 1585 ms | in=1780 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:49:31.360+00:00] run 21 #0008 snowmap/S16: IC1=No IC2=No EC1=No -> exclude | 1544 ms | in=1812 out=33 cache_w=0 cache_r=0
+[2026-12-13T14:49:32.861+00:00] run 21 #0009 snowmap/S10: IC1=No IC2=No EC1=Yes -> exclude | 1479 ms | in=1938 out=35 cache_w=0 cache_r=0
+[2026-12-13T14:49:34.370+00:00] run 21 #0010 snowmap/S04: IC1=Yes IC2=No EC1=No -> exclude | 1495 ms | in=1899 out=35 cache_w=0 cache_r=0
+[2026-12-13T14:49:35.809+00:00] run 21 #0011 snowmap/S11: IC1=Yes IC2=Yes EC1=No -> include | 1413 ms | in=1902 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:49:37.270+00:00] run 21 #0012 snowmap/S13: IC1=Yes IC2=Yes EC1=No -> include | 1444 ms | in=1699 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:49:38.670+00:00] run 21 #0013 snowmap/S05: IC1=No IC2=No EC1=No -> exclude | 1372 ms | in=1909 out=33 cache_w=0 cache_r=0
+[2026-12-13T14:49:40.044+00:00] run 21 #0014 snowmap/S09: IC1=Yes IC2=Yes EC1=No -> include | 1362 ms | in=2052 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:49:41.481+00:00] run 21 #0015 snowmap/S18: IC1=Yes IC2=Yes EC1=No -> include | 1405 ms | in=1864 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:49:42.858+00:00] run 21 #0016 snowmap/S15: IC1=Yes IC2=No EC1=Yes -> exclude | 1370 ms | in=2186 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:49:44.237+00:00] run 21 #0017 snowmap/S01: IC1=Yes IC2=Yes EC1=No -> include | 1345 ms | in=1841 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:49:45.829+00:00] run 21 #0018 snowmap/S02: IC1=Yes IC2=No EC1=No -> exclude | 1567 ms | in=1957 out=35 cache_w=0 cache_r=0
+[2026-12-13T14:49:45.845+00:00] run 21: fim em 26.882 s | ok=18 erros=0
+[2026-12-13T14:49:45.845+00:00] run 22: início (18 classificações)
+[2026-12-13T14:49:47.117+00:00] run 22 #0001 snowmap/S12: IC1=Yes IC2=Yes EC1=No -> include | 1242 ms | in=1780 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:49:48.526+00:00] run 22 #0002 snowmap/S18: IC1=Yes IC2=Yes EC1=No -> include | 1390 ms | in=1864 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:49:49.948+00:00] run 22 #0003 snowmap/S10: IC1=No IC2=No EC1=Yes -> exclude | 1394 ms | in=1938 out=35 cache_w=0 cache_r=0
+[2026-12-13T14:49:51.475+00:00] run 22 #0004 snowmap/S08: IC1=Yes IC2=Yes EC1=No -> include | 1499 ms | in=1912 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:49:53.474+00:00] run 22 #0005 snowmap/S03: IC1=Yes IC2=Yes EC1=No -> include | 1986 ms | in=1942 out=87 cache_w=0 cache_r=0
+[2026-12-13T14:49:55.291+00:00] run 22 #0006 snowmap/S05: IC1=No IC2=No EC1=No -> exclude | 1774 ms | in=1909 out=33 cache_w=0 cache_r=0
+[2026-12-13T14:49:56.849+00:00] run 22 #0007 snowmap/S14: IC1=Yes IC2=No EC1=Yes -> exclude | 1535 ms | in=1923 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:49:58.432+00:00] run 22 #0008 snowmap/S06: IC1=Yes IC2=Yes EC1=No -> include | 1574 ms | in=1961 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:49:59.851+00:00] run 22 #0009 snowmap/S13: IC1=Yes IC2=Yes EC1=No -> include | 1385 ms | in=1699 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:50:01.546+00:00] run 22 #0010 snowmap/S07: IC1=No IC2=No EC1=No -> exclude | 1672 ms | in=1976 out=33 cache_w=0 cache_r=0
+[2026-12-13T14:50:03.324+00:00] run 22 #0011 snowmap/S02: IC1=Yes IC2=No EC1=No -> exclude | 1751 ms | in=1957 out=35 cache_w=0 cache_r=0
+[2026-12-13T14:50:04.770+00:00] run 22 #0012 snowmap/S16: IC1=No IC2=No EC1=No -> exclude | 1431 ms | in=1812 out=33 cache_w=0 cache_r=0
+[2026-12-13T14:50:06.181+00:00] run 22 #0013 snowmap/S17: IC1=Yes IC2=Yes EC1=No -> include | 1378 ms | in=1887 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:50:07.629+00:00] run 22 #0014 snowmap/S11: IC1=Yes IC2=Yes EC1=No -> include | 1438 ms | in=1902 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:50:09.047+00:00] run 22 #0015 snowmap/S09: IC1=Yes IC2=Yes EC1=No -> include | 1404 ms | in=2052 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:50:11.748+00:00] run 22 #0016 snowmap/S04: IC1=Yes IC2=No EC1=No -> exclude | 2666 ms | in=1899 out=123 cache_w=0 cache_r=0
+[2026-12-13T14:50:13.227+00:00] run 22 #0017 snowmap/S01: IC1=Yes IC2=Yes EC1=No -> include | 1460 ms | in=1841 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:50:14.802+00:00] run 22 #0018 snowmap/S15: IC1=Yes IC2=No EC1=Yes -> exclude | 1551 ms | in=2186 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:50:14.829+00:00] run 22: fim em 28.955 s | ok=18 erros=0
+[2026-12-13T14:50:14.829+00:00] run 23: início (18 classificações)
+[2026-12-13T14:50:16.715+00:00] run 23 #0001 snowmap/S18: IC1=Yes IC2=Yes EC1=No -> include | 1866 ms | in=1864 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:50:18.210+00:00] run 23 #0002 snowmap/S15: IC1=Yes IC2=No EC1=Yes -> exclude | 1482 ms | in=2186 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:50:20.590+00:00] run 23 #0003 snowmap/S04: IC1=Yes IC2=No EC1=No -> exclude | 2335 ms | in=1899 out=143 cache_w=0 cache_r=0
+[2026-12-13T14:50:21.916+00:00] run 23 #0004 snowmap/S17: IC1=Yes IC2=Yes EC1=No -> include | 1308 ms | in=1887 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:50:23.879+00:00] run 23 #0005 snowmap/S07: IC1=No IC2=No EC1=No -> exclude | 1932 ms | in=1976 out=101 cache_w=0 cache_r=0
+[2026-12-13T14:50:25.802+00:00] run 23 #0006 snowmap/S03: IC1=Yes IC2=Yes EC1=No -> include | 1902 ms | in=1942 out=92 cache_w=0 cache_r=0
+[2026-12-13T14:50:27.103+00:00] run 23 #0007 snowmap/S10: IC1=No IC2=No EC1=Yes -> exclude | 1284 ms | in=1938 out=35 cache_w=0 cache_r=0
+[2026-12-13T14:50:28.466+00:00] run 23 #0008 snowmap/S13: IC1=Yes IC2=Yes EC1=No -> include | 1346 ms | in=1699 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:50:29.861+00:00] run 23 #0009 snowmap/S05: IC1=No IC2=No EC1=No -> exclude | 1373 ms | in=1909 out=33 cache_w=0 cache_r=0
+[2026-12-13T14:50:31.329+00:00] run 23 #0010 snowmap/S06: IC1=Yes IC2=Yes EC1=No -> include | 1435 ms | in=1961 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:50:32.825+00:00] run 23 #0011 snowmap/S11: IC1=Yes IC2=Yes EC1=No -> include | 1485 ms | in=1902 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:50:34.211+00:00] run 23 #0012 snowmap/S01: IC1=Yes IC2=Yes EC1=No -> include | 1369 ms | in=1841 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:50:35.851+00:00] run 23 #0013 snowmap/S02: IC1=Yes IC2=No EC1=No -> exclude | 1604 ms | in=1957 out=35 cache_w=0 cache_r=0
+[2026-12-13T14:50:37.148+00:00] run 23 #0014 snowmap/S16: IC1=No IC2=No EC1=No -> exclude | 1279 ms | in=1812 out=33 cache_w=0 cache_r=0
+[2026-12-13T14:50:38.482+00:00] run 23 #0015 snowmap/S08: IC1=Yes IC2=Yes EC1=No -> include | 1320 ms | in=1912 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:50:39.903+00:00] run 23 #0016 snowmap/S14: IC1=Yes IC2=No EC1=Yes -> exclude | 1385 ms | in=1923 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:50:41.271+00:00] run 23 #0017 snowmap/S09: IC1=Yes IC2=Yes EC1=No -> include | 1349 ms | in=2052 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:50:42.683+00:00] run 23 #0018 snowmap/S12: IC1=Yes IC2=Yes EC1=No -> include | 1389 ms | in=1780 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:50:42.712+00:00] run 23: fim em 27.855 s | ok=18 erros=0
+[2026-12-13T14:50:42.712+00:00] run 24: início (18 classificações)
+[2026-12-13T14:50:44.179+00:00] run 24 #0001 snowmap/S11: IC1=Yes IC2=Yes EC1=No -> include | 1449 ms | in=1902 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:50:45.775+00:00] run 24 #0002 snowmap/S08: IC1=Yes IC2=Yes EC1=No -> include | 1570 ms | in=1912 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:50:47.191+00:00] run 24 #0003 snowmap/S10: IC1=No IC2=No EC1=Yes -> exclude | 1399 ms | in=1938 out=35 cache_w=0 cache_r=0
+[2026-12-13T14:50:49.314+00:00] run 24 #0004 snowmap/S04: IC1=Yes IC2=No EC1=No -> exclude | 2098 ms | in=1899 out=121 cache_w=0 cache_r=0
+[2026-12-13T14:50:50.720+00:00] run 24 #0005 snowmap/S18: IC1=Yes IC2=Yes EC1=No -> include | 1381 ms | in=1864 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:50:52.740+00:00] run 24 #0006 snowmap/S07: IC1=No IC2=No EC1=No -> exclude | 2011 ms | in=1976 out=101 cache_w=0 cache_r=0
+[2026-12-13T14:50:54.117+00:00] run 24 #0007 snowmap/S12: IC1=Yes IC2=Yes EC1=No -> include | 1348 ms | in=1780 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:50:55.962+00:00] run 24 #0008 snowmap/S02: IC1=Yes IC2=No EC1=No -> exclude | 1819 ms | in=1957 out=35 cache_w=0 cache_r=0
+[2026-12-13T14:50:57.327+00:00] run 24 #0009 snowmap/S01: IC1=Yes IC2=Yes EC1=No -> include | 1346 ms | in=1841 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:50:58.732+00:00] run 24 #0010 snowmap/S05: IC1=No IC2=No EC1=No -> exclude | 1384 ms | in=1909 out=33 cache_w=0 cache_r=0
+[2026-12-13T14:51:00.082+00:00] run 24 #0011 snowmap/S13: IC1=Yes IC2=Yes EC1=No -> include | 1334 ms | in=1699 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:51:01.455+00:00] run 24 #0012 snowmap/S09: IC1=Yes IC2=Yes EC1=No -> include | 1349 ms | in=2052 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:51:02.900+00:00] run 24 #0013 snowmap/S16: IC1=No IC2=No EC1=No -> exclude | 1418 ms | in=1812 out=33 cache_w=0 cache_r=0
+[2026-12-13T14:51:04.367+00:00] run 24 #0014 snowmap/S17: IC1=Yes IC2=Yes EC1=No -> include | 1446 ms | in=1887 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:51:05.783+00:00] run 24 #0015 snowmap/S14: IC1=Yes IC2=No EC1=Yes -> exclude | 1397 ms | in=1923 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:51:07.242+00:00] run 24 #0016 snowmap/S15: IC1=Yes IC2=No EC1=Yes -> exclude | 1431 ms | in=2186 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:51:09.308+00:00] run 24 #0017 snowmap/S03: IC1=Yes IC2=Yes EC1=No -> include | 2048 ms | in=1942 out=98 cache_w=0 cache_r=0
+[2026-12-13T14:51:10.645+00:00] run 24 #0018 snowmap/S06: IC1=Yes IC2=Yes EC1=No -> include | 1307 ms | in=1961 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:51:10.661+00:00] run 24: fim em 27.933 s | ok=18 erros=0
+[2026-12-13T14:51:10.661+00:00] run 25: início (18 classificações)
+[2026-12-13T14:51:12.097+00:00] run 25 #0001 snowmap/S18: IC1=Yes IC2=Yes EC1=No -> include | 1426 ms | in=1864 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:51:13.430+00:00] run 25 #0002 snowmap/S13: IC1=Yes IC2=Yes EC1=No -> include | 1314 ms | in=1699 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:51:14.908+00:00] run 25 #0003 snowmap/S10: IC1=No IC2=No EC1=Yes -> exclude | 1445 ms | in=1938 out=35 cache_w=0 cache_r=0
+[2026-12-13T14:51:17.245+00:00] run 25 #0004 snowmap/S07: IC1=No IC2=No EC1=No -> exclude | 2306 ms | in=1976 out=135 cache_w=0 cache_r=0
+[2026-12-13T14:51:18.970+00:00] run 25 #0005 snowmap/S02: IC1=Yes IC2=No EC1=No -> exclude | 1704 ms | in=1957 out=35 cache_w=0 cache_r=0
+[2026-12-13T14:51:20.498+00:00] run 25 #0006 snowmap/S08: IC1=Yes IC2=Yes EC1=No -> include | 1506 ms | in=1912 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:51:22.771+00:00] run 25 #0007 snowmap/S04: IC1=Yes IC2=No EC1=No -> exclude | 2251 ms | in=1899 out=144 cache_w=0 cache_r=0
+[2026-12-13T14:51:24.260+00:00] run 25 #0008 snowmap/S01: IC1=Yes IC2=Yes EC1=No -> include | 1477 ms | in=1841 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:51:26.011+00:00] run 25 #0009 snowmap/S03: IC1=Yes IC2=Yes EC1=No -> include | 1728 ms | in=1942 out=88 cache_w=0 cache_r=0
+[2026-12-13T14:51:27.470+00:00] run 25 #0010 snowmap/S12: IC1=Yes IC2=Yes EC1=No -> include | 1433 ms | in=1780 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:51:28.954+00:00] run 25 #0011 snowmap/S11: IC1=Yes IC2=Yes EC1=No -> include | 1464 ms | in=1902 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:51:30.491+00:00] run 25 #0012 snowmap/S14: IC1=Yes IC2=No EC1=Yes -> exclude | 1522 ms | in=1923 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:51:31.893+00:00] run 25 #0013 snowmap/S05: IC1=No IC2=No EC1=No -> exclude | 1369 ms | in=1909 out=33 cache_w=0 cache_r=0
+[2026-12-13T14:51:33.375+00:00] run 25 #0014 snowmap/S06: IC1=Yes IC2=Yes EC1=No -> include | 1468 ms | in=1961 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:51:34.757+00:00] run 25 #0015 snowmap/S15: IC1=Yes IC2=No EC1=Yes -> exclude | 1364 ms | in=2186 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:51:36.206+00:00] run 25 #0016 snowmap/S17: IC1=Yes IC2=Yes EC1=No -> include | 1415 ms | in=1887 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:51:37.543+00:00] run 25 #0017 snowmap/S09: IC1=Yes IC2=Yes EC1=No -> include | 1331 ms | in=2052 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:51:38.932+00:00] run 25 #0018 snowmap/S16: IC1=No IC2=No EC1=No -> exclude | 1355 ms | in=1812 out=33 cache_w=0 cache_r=0
+[2026-12-13T14:51:38.948+00:00] run 25: fim em 28.265 s | ok=18 erros=0
+[2026-12-13T14:51:38.948+00:00] run 26: início (18 classificações)
+[2026-12-13T14:51:41.107+00:00] run 26 #0001 snowmap/S07: IC1=No IC2=No EC1=No -> exclude | 2132 ms | in=1976 out=102 cache_w=0 cache_r=0
+[2026-12-13T14:51:42.595+00:00] run 26 #0002 snowmap/S06: IC1=Yes IC2=Yes EC1=No -> include | 1468 ms | in=1961 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:51:44.144+00:00] run 26 #0003 snowmap/S04: IC1=Yes IC2=No EC1=No -> exclude | 1532 ms | in=1899 out=35 cache_w=0 cache_r=0
+[2026-12-13T14:51:45.895+00:00] run 26 #0004 snowmap/S10: IC1=No IC2=No EC1=Yes -> exclude | 1726 ms | in=1938 out=35 cache_w=0 cache_r=0
+[2026-12-13T14:51:47.281+00:00] run 26 #0005 snowmap/S08: IC1=Yes IC2=Yes EC1=No -> include | 1365 ms | in=1912 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:51:48.760+00:00] run 26 #0006 snowmap/S09: IC1=Yes IC2=Yes EC1=No -> include | 1455 ms | in=2052 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:51:50.272+00:00] run 26 #0007 snowmap/S02: IC1=Yes IC2=No EC1=No -> exclude | 1499 ms | in=1957 out=35 cache_w=0 cache_r=0
+[2026-12-13T14:51:51.750+00:00] run 26 #0008 snowmap/S11: IC1=Yes IC2=Yes EC1=No -> include | 1458 ms | in=1902 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:51:53.097+00:00] run 26 #0009 snowmap/S17: IC1=Yes IC2=Yes EC1=No -> include | 1322 ms | in=1887 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:51:54.550+00:00] run 26 #0010 snowmap/S03: IC1=Yes IC2=Yes EC1=No -> include | 1423 ms | in=1942 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:51:55.946+00:00] run 26 #0011 snowmap/S18: IC1=Yes IC2=Yes EC1=No -> include | 1378 ms | in=1864 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:51:57.371+00:00] run 26 #0012 snowmap/S01: IC1=Yes IC2=Yes EC1=No -> include | 1405 ms | in=1841 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:51:58.859+00:00] run 26 #0013 snowmap/S15: IC1=Yes IC2=No EC1=Yes -> exclude | 1464 ms | in=2186 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:52:00.302+00:00] run 26 #0014 snowmap/S14: IC1=Yes IC2=No EC1=Yes -> exclude | 1421 ms | in=1923 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:52:01.654+00:00] run 26 #0015 snowmap/S05: IC1=No IC2=No EC1=No -> exclude | 1331 ms | in=1909 out=33 cache_w=0 cache_r=0
+[2026-12-13T14:52:03.050+00:00] run 26 #0016 snowmap/S13: IC1=Yes IC2=Yes EC1=No -> include | 1377 ms | in=1699 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:52:04.605+00:00] run 26 #0017 snowmap/S16: IC1=No IC2=No EC1=No -> exclude | 1546 ms | in=1812 out=33 cache_w=0 cache_r=0
+[2026-12-13T14:52:06.073+00:00] run 26 #0018 snowmap/S12: IC1=Yes IC2=Yes EC1=No -> include | 1432 ms | in=1780 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:52:06.090+00:00] run 26: fim em 27.118 s | ok=18 erros=0
+[2026-12-13T14:52:06.090+00:00] run 27: início (18 classificações)
+[2026-12-13T14:52:07.589+00:00] run 27 #0001 snowmap/S17: IC1=Yes IC2=Yes EC1=No -> include | 1474 ms | in=1887 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:52:09.755+00:00] run 27 #0002 snowmap/S05: IC1=No IC2=No EC1=No -> exclude | 2135 ms | in=1909 out=33 cache_w=0 cache_r=0
+[2026-12-13T14:52:11.315+00:00] run 27 #0003 snowmap/S06: IC1=Yes IC2=Yes EC1=No -> include | 1538 ms | in=1961 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:52:13.148+00:00] run 27 #0004 snowmap/S02: IC1=Yes IC2=No EC1=No -> exclude | 1806 ms | in=1957 out=35 cache_w=0 cache_r=0
+[2026-12-13T14:52:14.454+00:00] run 27 #0005 snowmap/S09: IC1=Yes IC2=Yes EC1=No -> include | 1290 ms | in=2052 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:52:16.862+00:00] run 27 #0006 snowmap/S04: IC1=Yes IC2=No EC1=No -> exclude | 2378 ms | in=1899 out=121 cache_w=0 cache_r=0
+[2026-12-13T14:52:18.648+00:00] run 27 #0007 snowmap/S03: IC1=Yes IC2=Yes EC1=No -> include | 1780 ms | in=1942 out=87 cache_w=0 cache_r=0
+[2026-12-13T14:52:20.062+00:00] run 27 #0008 snowmap/S13: IC1=Yes IC2=Yes EC1=No -> include | 1377 ms | in=1699 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:52:21.412+00:00] run 27 #0009 snowmap/S01: IC1=Yes IC2=Yes EC1=No -> include | 1337 ms | in=1841 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:52:22.837+00:00] run 27 #0010 snowmap/S18: IC1=Yes IC2=Yes EC1=No -> include | 1402 ms | in=1864 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:52:24.841+00:00] run 27 #0011 snowmap/S07: IC1=No IC2=No EC1=No -> exclude | 1983 ms | in=1976 out=101 cache_w=0 cache_r=0
+[2026-12-13T14:52:26.311+00:00] run 27 #0012 snowmap/S12: IC1=Yes IC2=Yes EC1=No -> include | 1452 ms | in=1780 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:52:27.734+00:00] run 27 #0013 snowmap/S14: IC1=Yes IC2=No EC1=Yes -> exclude | 1401 ms | in=1923 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:52:29.089+00:00] run 27 #0014 snowmap/S16: IC1=No IC2=No EC1=No -> exclude | 1342 ms | in=1812 out=33 cache_w=0 cache_r=0
+[2026-12-13T14:52:30.398+00:00] run 27 #0015 snowmap/S11: IC1=Yes IC2=Yes EC1=No -> include | 1288 ms | in=1902 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:52:32.035+00:00] run 27 #0016 snowmap/S15: IC1=Yes IC2=No EC1=Yes -> exclude | 1604 ms | in=2186 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:52:33.449+00:00] run 27 #0017 snowmap/S10: IC1=No IC2=No EC1=Yes -> exclude | 1392 ms | in=1938 out=35 cache_w=0 cache_r=0
+[2026-12-13T14:52:35.199+00:00] run 27 #0018 snowmap/S08: IC1=Yes IC2=Yes EC1=No -> include | 1736 ms | in=1912 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:52:35.232+00:00] run 27: fim em 29.115 s | ok=18 erros=0
+[2026-12-13T14:52:35.232+00:00] run 28: início (18 classificações)
+[2026-12-13T14:52:36.728+00:00] run 28 #0001 snowmap/S03: IC1=Yes IC2=Yes EC1=No -> include | 1473 ms | in=1942 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:52:38.378+00:00] run 28 #0002 snowmap/S15: IC1=Yes IC2=No EC1=Yes -> exclude | 1634 ms | in=2186 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:52:40.016+00:00] run 28 #0003 snowmap/S02: IC1=Yes IC2=No EC1=No -> exclude | 1615 ms | in=1957 out=35 cache_w=0 cache_r=0
+[2026-12-13T14:52:41.453+00:00] run 28 #0004 snowmap/S05: IC1=No IC2=No EC1=No -> exclude | 1413 ms | in=1909 out=33 cache_w=0 cache_r=0
+[2026-12-13T14:52:42.810+00:00] run 28 #0005 snowmap/S11: IC1=Yes IC2=Yes EC1=No -> include | 1344 ms | in=1902 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:52:44.842+00:00] run 28 #0006 snowmap/S07: IC1=No IC2=No EC1=No -> exclude | 2007 ms | in=1976 out=116 cache_w=0 cache_r=0
+[2026-12-13T14:52:46.291+00:00] run 28 #0007 snowmap/S18: IC1=Yes IC2=Yes EC1=No -> include | 1426 ms | in=1864 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:52:47.769+00:00] run 28 #0008 snowmap/S16: IC1=No IC2=No EC1=No -> exclude | 1458 ms | in=1812 out=33 cache_w=0 cache_r=0
+[2026-12-13T14:52:49.212+00:00] run 28 #0009 snowmap/S01: IC1=Yes IC2=Yes EC1=No -> include | 1420 ms | in=1841 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:52:50.577+00:00] run 28 #0010 snowmap/S08: IC1=Yes IC2=Yes EC1=No -> include | 1346 ms | in=1912 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:52:51.865+00:00] run 28 #0011 snowmap/S06: IC1=Yes IC2=Yes EC1=No -> include | 1270 ms | in=1961 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:52:53.471+00:00] run 28 #0012 snowmap/S12: IC1=Yes IC2=Yes EC1=No -> include | 1577 ms | in=1780 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:52:54.833+00:00] run 28 #0013 snowmap/S17: IC1=Yes IC2=Yes EC1=No -> include | 1348 ms | in=1887 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:52:57.132+00:00] run 28 #0014 snowmap/S04: IC1=Yes IC2=No EC1=No -> exclude | 2270 ms | in=1899 out=140 cache_w=0 cache_r=0
+[2026-12-13T14:52:58.544+00:00] run 28 #0015 snowmap/S14: IC1=Yes IC2=No EC1=Yes -> exclude | 1393 ms | in=1923 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:52:59.868+00:00] run 28 #0016 snowmap/S10: IC1=No IC2=No EC1=Yes -> exclude | 1296 ms | in=1938 out=35 cache_w=0 cache_r=0
+[2026-12-13T14:53:01.196+00:00] run 28 #0017 snowmap/S09: IC1=Yes IC2=Yes EC1=No -> include | 1320 ms | in=2052 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:53:02.834+00:00] run 28 #0018 snowmap/S13: IC1=Yes IC2=Yes EC1=No -> include | 1603 ms | in=1699 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:53:02.850+00:00] run 28: fim em 27.603 s | ok=18 erros=0
+[2026-12-13T14:53:02.850+00:00] run 29: início (18 classificações)
+[2026-12-13T14:53:04.240+00:00] run 29 #0001 snowmap/S16: IC1=No IC2=No EC1=No -> exclude | 1356 ms | in=1812 out=33 cache_w=0 cache_r=0
+[2026-12-13T14:53:05.657+00:00] run 29 #0002 snowmap/S12: IC1=Yes IC2=Yes EC1=No -> include | 1395 ms | in=1780 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:53:06.965+00:00] run 29 #0003 snowmap/S13: IC1=Yes IC2=Yes EC1=No -> include | 1277 ms | in=1699 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:53:08.699+00:00] run 29 #0004 snowmap/S18: IC1=Yes IC2=Yes EC1=No -> include | 1706 ms | in=1864 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:53:10.318+00:00] run 29 #0005 snowmap/S09: IC1=Yes IC2=Yes EC1=No -> include | 1607 ms | in=2052 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:53:11.684+00:00] run 29 #0006 snowmap/S08: IC1=Yes IC2=Yes EC1=No -> include | 1342 ms | in=1912 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:53:13.164+00:00] run 29 #0007 snowmap/S15: IC1=Yes IC2=No EC1=Yes -> exclude | 1453 ms | in=2186 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:53:14.598+00:00] run 29 #0008 snowmap/S06: IC1=Yes IC2=Yes EC1=No -> include | 1422 ms | in=1961 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:53:16.066+00:00] run 29 #0009 snowmap/S17: IC1=Yes IC2=Yes EC1=No -> include | 1443 ms | in=1887 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:53:17.459+00:00] run 29 #0010 snowmap/S14: IC1=Yes IC2=No EC1=Yes -> exclude | 1370 ms | in=1923 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:53:19.514+00:00] run 29 #0011 snowmap/S07: IC1=No IC2=No EC1=No -> exclude | 2044 ms | in=1976 out=108 cache_w=0 cache_r=0
+[2026-12-13T14:53:20.996+00:00] run 29 #0012 snowmap/S11: IC1=Yes IC2=Yes EC1=No -> include | 1462 ms | in=1902 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:53:23.212+00:00] run 29 #0013 snowmap/S04: IC1=Yes IC2=No EC1=No -> exclude | 2197 ms | in=1899 out=118 cache_w=0 cache_r=0
+[2026-12-13T14:53:24.596+00:00] run 29 #0014 snowmap/S10: IC1=No IC2=No EC1=Yes -> exclude | 1351 ms | in=1938 out=35 cache_w=0 cache_r=0
+[2026-12-13T14:53:26.013+00:00] run 29 #0015 snowmap/S01: IC1=Yes IC2=Yes EC1=No -> include | 1392 ms | in=1841 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:53:27.642+00:00] run 29 #0016 snowmap/S02: IC1=Yes IC2=No EC1=No -> exclude | 1613 ms | in=1957 out=35 cache_w=0 cache_r=0
+[2026-12-13T14:53:28.967+00:00] run 29 #0017 snowmap/S05: IC1=No IC2=No EC1=No -> exclude | 1303 ms | in=1909 out=33 cache_w=0 cache_r=0
+[2026-12-13T14:53:30.799+00:00] run 29 #0018 snowmap/S03: IC1=Yes IC2=Yes EC1=No -> include | 1811 ms | in=1942 out=89 cache_w=0 cache_r=0
+[2026-12-13T14:53:30.832+00:00] run 29: fim em 27.947 s | ok=18 erros=0
+[2026-12-13T14:53:30.832+00:00] run 30: início (18 classificações)
+[2026-12-13T14:53:32.203+00:00] run 30 #0001 snowmap/S05: IC1=No IC2=No EC1=No -> exclude | 1350 ms | in=1909 out=33 cache_w=0 cache_r=0
+[2026-12-13T14:53:34.876+00:00] run 30 #0002 snowmap/S07: IC1=No IC2=No EC1=No -> exclude | 2653 ms | in=1976 out=159 cache_w=0 cache_r=0
+[2026-12-13T14:53:36.350+00:00] run 30 #0003 snowmap/S15: IC1=Yes IC2=No EC1=Yes -> exclude | 1444 ms | in=2186 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:53:37.745+00:00] run 30 #0004 snowmap/S01: IC1=Yes IC2=Yes EC1=No -> include | 1358 ms | in=1841 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:53:39.390+00:00] run 30 #0005 snowmap/S11: IC1=Yes IC2=Yes EC1=No -> include | 1628 ms | in=1902 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:53:41.002+00:00] run 30 #0006 snowmap/S08: IC1=Yes IC2=Yes EC1=No -> include | 1598 ms | in=1912 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:53:42.528+00:00] run 30 #0007 snowmap/S17: IC1=Yes IC2=Yes EC1=No -> include | 1507 ms | in=1887 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:53:44.082+00:00] run 30 #0008 snowmap/S06: IC1=Yes IC2=Yes EC1=No -> include | 1541 ms | in=1961 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:53:45.562+00:00] run 30 #0009 snowmap/S10: IC1=No IC2=No EC1=Yes -> exclude | 1443 ms | in=1938 out=35 cache_w=0 cache_r=0
+[2026-12-13T14:53:46.991+00:00] run 30 #0010 snowmap/S03: IC1=Yes IC2=Yes EC1=No -> include | 1408 ms | in=1942 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:53:48.484+00:00] run 30 #0011 snowmap/S18: IC1=Yes IC2=Yes EC1=No -> include | 1474 ms | in=1864 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:53:50.100+00:00] run 30 #0012 snowmap/S13: IC1=Yes IC2=Yes EC1=No -> include | 1604 ms | in=1699 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:53:51.491+00:00] run 30 #0013 snowmap/S12: IC1=Yes IC2=Yes EC1=No -> include | 1360 ms | in=1780 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:53:53.076+00:00] run 30 #0014 snowmap/S02: IC1=Yes IC2=No EC1=No -> exclude | 1565 ms | in=1957 out=35 cache_w=0 cache_r=0
+[2026-12-13T14:53:54.703+00:00] run 30 #0015 snowmap/S16: IC1=No IC2=No EC1=No -> exclude | 1619 ms | in=1812 out=33 cache_w=0 cache_r=0
+[2026-12-13T14:53:56.171+00:00] run 30 #0016 snowmap/S09: IC1=Yes IC2=Yes EC1=No -> include | 1436 ms | in=2052 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:53:57.701+00:00] run 30 #0017 snowmap/S14: IC1=Yes IC2=No EC1=Yes -> exclude | 1509 ms | in=1923 out=37 cache_w=0 cache_r=0
+[2026-12-13T14:53:59.092+00:00] run 30 #0018 snowmap/S04: IC1=Yes IC2=No EC1=No -> exclude | 1378 ms | in=1899 out=35 cache_w=0 cache_r=0
+[2026-12-13T14:53:59.099+00:00] run 30: fim em 28.261 s | ok=18 erros=0
+[2026-12-13T14:53:59.113+00:00] sessão concluída. Rode: python src/analyze.py runs\20261213T144021Z
